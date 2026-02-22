@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+table th, table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+#filterBtn {
+    margin-top: 25px;
+}

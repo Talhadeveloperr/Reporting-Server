@@ -1,0 +1,859 @@
+2025-12-03 20:02:54 | INFO | performance | Report: FeeChallanReport | SQL: 2.9119s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 2.9119s | Rows: 0
+2025-12-03 20:02:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 0.0000s | Rows: 0
+2025-12-03 20:02:54 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 0.0000s | Rows: 0
+2025-12-03 20:02:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0002s | TOTAL: 0.0002s | Rows: 0
+2025-12-03 20:05:16 | INFO | performance | Report: FeeChallanReport | SQL: 2.0722s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 2.0722s | Rows: 0
+2025-12-03 20:05:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 0.0000s | Rows: 0
+2025-12-03 20:05:16 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 0.0000s | Rows: 0
+2025-12-03 20:05:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0002s | TOTAL: 0.0002s | Rows: 0
+2025-12-03 20:07:59 | INFO | performance | Report: FeeChallanReport | SQL: 13.4201s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 13.4201s | Rows: 390
+2025-12-03 20:07:59 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0406s | HTML: 0.0000s | TOTAL: 0.0406s | Rows: 390
+2025-12-03 20:07:59 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0260s | TOTAL: 0.0260s | Rows: 390
+2025-12-03 20:07:59 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 0.0270s | TOTAL: 0.0270s | Rows: 390
+2025-12-03 20:40:30 | INFO | performance | Report: FeeChallanReport | SQL: 27.3271s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 27.3271s | Rows: 80853
+2025-12-03 20:40:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0017s | HTML: 0.0000s | TOTAL: 0.0017s | Rows: 80853
+2025-12-03 20:40:33 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 2.9690s | TOTAL: 2.9690s | Rows: 80853
+2025-12-03 20:40:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 3.0446s | TOTAL: 3.0446s | Rows: 80853
+2025-12-03 20:48:32 | INFO | performance | Report: FeeChallanReport | SQL: 34.8309s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 34.8309s | Rows: 80853
+2025-12-03 20:48:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0011s | HTML: 0.0000s | TOTAL: 0.0011s | Rows: 80853
+2025-12-03 20:48:33 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 1.0409s | TOTAL: 1.0409s | Rows: 80853
+2025-12-03 20:48:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 1.0759s | TOTAL: 1.0759s | Rows: 80853
+2025-12-03 20:49:49 | INFO | performance | Report: FeeChallanReport | SQL: 32.8810s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 32.8810s | Rows: 80853
+2025-12-03 20:49:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0008s | HTML: 0.0000s | TOTAL: 0.0008s | Rows: 80853
+2025-12-03 20:49:50 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 1.0042s | TOTAL: 1.0042s | Rows: 80853
+2025-12-03 20:49:51 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 1.0386s | TOTAL: 1.0386s | Rows: 80853
+2025-12-03 20:52:36 | INFO | performance | Report: FeeChallanReport | SQL: 34.5403s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 34.5403s | Rows: 80853
+2025-12-03 20:52:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0009s | HTML: 0.0000s | TOTAL: 0.0009s | Rows: 80853
+2025-12-03 20:52:39 | INFO | performance | Report: Fee Challan Report | SQL: 0.0000s | Pandas: 0.0000s | HTML: 2.8734s | TOTAL: 2.8734s | Rows: 80853
+2025-12-03 20:52:39 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 2.9434s | TOTAL: 2.9434s | Rows: 80853
+2025-12-03 22:07:23 | INFO | performance | Report: FeeChallanReport | SQL: 24.2937s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 24.8169s | Rows: 80853
+2025-12-03 22:17:59 | INFO | performance | Report: FeeChallanReport | SQL: 24.3579s | Pandas: 0.0000s | HTML: 0.0000s | TOTAL: 24.8895s | Rows: 80853
+2025-12-03 23:02:52 | INFO | performance | Report: FeeChallanReport | SQL: 25.6010s | Pandas: 0.0000s | HTML: 0.8252s | TOTAL: 26.4262s | Rows: 80853
+2025-12-03 23:05:00 | INFO | performance | Report: FeeChallanReport | SQL: 0.0000s | Pandas: 0.0000s | HTML: 2.5914s | TOTAL: 2.5916s | Rows: 80853
+2025-12-04 01:25:51 | INFO | performance | Report: FeeChallanReport | SQL: 3.7060s | Pandas: 0.0000s | HTML: 0.0065s | TOTAL: 3.7125s | Rows: 4
+2025-12-04 01:26:02 | INFO | performance | Report: FeeChallanReport | SQL: 3.2346s | Pandas: 0.0000s | HTML: 0.0032s | TOTAL: 3.2378s | Rows: 4
+2025-12-04 01:30:10 | INFO | performance | Report: FeeChallanReport | SQL: 3.5401s | Pandas: 0.0007s | HTML: 0.0048s | TOTAL: 3.5456s | Rows: 4
+2025-12-04 01:30:20 | INFO | performance | Report: FeeChallanReport | SQL: 3.1543s | Pandas: 0.0019s | HTML: 0.0052s | TOTAL: 3.1615s | Rows: 4
+2025-12-04 01:30:55 | INFO | performance | Report: FeeChallanReport | SQL: 14.1853s | Pandas: 0.0015s | HTML: 0.0047s | TOTAL: 14.1916s | Rows: 50
+2025-12-04 01:31:33 | INFO | performance | Report: FeeChallanReport | SQL: 23.0321s | Pandas: 0.0005s | HTML: 0.0020s | TOTAL: 23.0347s | Rows: 50
+2025-12-04 01:40:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0083s | Pandas: 0.0011s | HTML: 0.0036s | TOTAL: 0.0132s | Rows: 4
+2025-12-04 01:41:23 | INFO | performance | Report: FeeChallanReport | SQL: 4.3832s | Pandas: 0.0011s | HTML: 0.0042s | TOTAL: 4.3886s | Rows: 10
+2025-12-04 01:41:29 | INFO | performance | Report: FeeChallanReport | SQL: 0.0102s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 0.0160s | Rows: 50
+2025-12-04 01:42:17 | INFO | performance | Report: FeeChallanReport | SQL: 5.0232s | Pandas: 0.0012s | HTML: 0.0039s | TOTAL: 5.0283s | Rows: 19
+2025-12-04 01:42:27 | INFO | performance | Report: FeeChallanReport | SQL: 5.9807s | Pandas: 0.0014s | HTML: 0.0049s | TOTAL: 5.9871s | Rows: 29
+2025-12-04 01:42:40 | INFO | performance | Report: FeeChallanReport | SQL: 8.6947s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 8.7006s | Rows: 50
+2025-12-04 01:56:19 | INFO | performance | Report: FeeChallanReport | SQL: 3.6401s | Pandas: 0.0005s | HTML: 0.0028s | TOTAL: 3.6434s | Rows: 4
+2025-12-04 02:07:58 | INFO | performance | Report: FeeChallanReport | SQL: 12.3635s | Pandas: 0.0020s | HTML: 0.0053s | TOTAL: 12.3708s | Rows: 50
+2025-12-04 02:08:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0093s | Pandas: 0.0019s | HTML: 0.0063s | TOTAL: 0.0177s | Rows: 35
+2025-12-04 02:08:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0023s | HTML: 0.0058s | TOTAL: 0.0173s | Rows: 50
+2025-12-04 02:08:35 | INFO | performance | Report: FeeChallanReport | SQL: 0.0129s | Pandas: 0.0021s | HTML: 0.0062s | TOTAL: 0.0214s | Rows: 50
+2025-12-04 02:08:37 | INFO | performance | Report: FeeChallanReport | SQL: 0.0100s | Pandas: 0.0012s | HTML: 0.0049s | TOTAL: 0.0162s | Rows: 50
+2025-12-04 02:08:41 | INFO | performance | Report: FeeChallanReport | SQL: 0.0102s | Pandas: 0.0019s | HTML: 0.0049s | TOTAL: 0.0171s | Rows: 35
+2025-12-04 02:08:44 | INFO | performance | Report: FeeChallanReport | SQL: 0.0157s | Pandas: 0.0021s | HTML: 0.0080s | TOTAL: 0.0260s | Rows: 50
+2025-12-04 02:08:51 | INFO | performance | Report: FeeChallanReport | SQL: 0.0076s | Pandas: 0.0010s | HTML: 0.0039s | TOTAL: 0.0125s | Rows: 10
+2025-12-04 02:08:52 | INFO | performance | Report: FeeChallanReport | SQL: 0.0109s | Pandas: 0.0012s | HTML: 0.0040s | TOTAL: 0.0162s | Rows: 25
+2025-12-04 02:08:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0079s | Pandas: 0.0012s | HTML: 0.0058s | TOTAL: 0.0150s | Rows: 50
+2025-12-04 02:08:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0171s | Pandas: 0.0022s | HTML: 0.0081s | TOTAL: 0.0274s | Rows: 100
+2025-12-04 02:09:57 | INFO | performance | Report: FeeChallanReport | SQL: 4.1344s | Pandas: 0.0004s | HTML: 0.0039s | TOTAL: 4.1387s | Rows: 4
+2025-12-04 10:22:23 | INFO | performance | Report: FeeChallanReport | SQL: 4.2887s | Pandas: 0.0014s | HTML: 0.0106s | TOTAL: 4.3007s | Rows: 4
+2025-12-04 10:34:13 | INFO | performance | Report: FeeChallanReport | SQL: 3.7901s | Pandas: 0.0009s | HTML: 0.0066s | TOTAL: 3.7976s | Rows: 4
+2025-12-04 10:38:04 | INFO | performance | Report: FeeChallanReport | SQL: 23.3742s | Pandas: 0.0013s | HTML: 0.0049s | TOTAL: 23.3805s | Rows: 50
+2025-12-04 13:19:51 | INFO | performance | Report: FeeChallanReport | SQL: 27.9265s | Pandas: 0.0008s | HTML: 0.0049s | TOTAL: 27.9322s | Rows: 50
+2025-12-04 13:27:31 | INFO | performance | Report: FeeChallanReport | SQL: 3.5923s | Pandas: 0.0009s | HTML: 0.0057s | TOTAL: 3.5990s | Rows: 4
+2025-12-04 13:27:42 | INFO | performance | Report: FeeChallanReport | SQL: 0.0018s | Pandas: 0.0003s | HTML: 0.0011s | TOTAL: 0.0033s | Rows: 4
+2025-12-04 13:28:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0044s | Pandas: 0.0003s | HTML: 0.0008s | TOTAL: 0.0055s | Rows: 4
+2025-12-04 13:28:38 | INFO | performance | Report: FeeChallanReport | SQL: 6.2924s | Pandas: 0.0005s | HTML: 0.0018s | TOTAL: 6.2947s | Rows: 42
+2025-12-04 13:28:57 | INFO | performance | Report: FeeChallanReport | SQL: 7.9156s | Pandas: 0.0009s | HTML: 0.0016s | TOTAL: 7.9182s | Rows: 50
+2025-12-04 13:29:01 | INFO | performance | Report: FeeChallanReport | SQL: 0.0033s | Pandas: 0.0006s | HTML: 0.0018s | TOTAL: 0.0058s | Rows: 30
+2025-12-04 13:29:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0039s | Pandas: 0.0006s | HTML: 0.0022s | TOTAL: 0.0068s | Rows: 50
+2025-12-04 13:29:14 | INFO | performance | Report: FeeChallanReport | SQL: 0.0040s | Pandas: 0.0004s | HTML: 0.0015s | TOTAL: 0.0058s | Rows: 50
+2025-12-04 13:29:38 | INFO | performance | Report: FeeChallanReport | SQL: 0.0045s | Pandas: 0.0004s | HTML: 0.0018s | TOTAL: 0.0067s | Rows: 50
+2025-12-04 13:29:39 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0010s | HTML: 0.0033s | TOTAL: 0.0105s | Rows: 50
+2025-12-04 13:29:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0031s | Pandas: 0.0003s | HTML: 0.0018s | TOTAL: 0.0052s | Rows: 30
+2025-12-04 13:30:01 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0009s | HTML: 0.0034s | TOTAL: 0.0109s | Rows: 50
+2025-12-04 13:30:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0059s | Pandas: 0.0006s | HTML: 0.0020s | TOTAL: 0.0085s | Rows: 50
+2025-12-04 13:30:19 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0009s | HTML: 0.0035s | TOTAL: 0.0107s | Rows: 50
+2025-12-04 13:30:20 | INFO | performance | Report: FeeChallanReport | SQL: 0.0028s | Pandas: 0.0006s | HTML: 0.0014s | TOTAL: 0.0048s | Rows: 50
+2025-12-04 13:30:22 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0010s | HTML: 0.0039s | TOTAL: 0.0115s | Rows: 50
+2025-12-04 13:30:23 | INFO | performance | Report: FeeChallanReport | SQL: 0.0031s | Pandas: 0.0003s | HTML: 0.0019s | TOTAL: 0.0053s | Rows: 50
+2025-12-04 13:30:24 | INFO | performance | Report: FeeChallanReport | SQL: 0.0061s | Pandas: 0.0009s | HTML: 0.0028s | TOTAL: 0.0099s | Rows: 50
+2025-12-04 13:30:24 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0009s | HTML: 0.0034s | TOTAL: 0.0107s | Rows: 50
+2025-12-04 13:30:25 | INFO | performance | Report: FeeChallanReport | SQL: 0.0037s | Pandas: 0.0005s | HTML: 0.0018s | TOTAL: 0.0061s | Rows: 50
+2025-12-04 13:30:25 | INFO | performance | Report: FeeChallanReport | SQL: 0.0048s | Pandas: 0.0008s | HTML: 0.0023s | TOTAL: 0.0080s | Rows: 50
+2025-12-04 13:30:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0033s | Pandas: 0.0008s | HTML: 0.0031s | TOTAL: 0.0073s | Rows: 50
+2025-12-04 13:30:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0026s | Pandas: 0.0004s | HTML: 0.0016s | TOTAL: 0.0046s | Rows: 50
+2025-12-04 13:30:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0057s | Pandas: 0.0009s | HTML: 0.0032s | TOTAL: 0.0099s | Rows: 50
+2025-12-04 13:30:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0060s | Pandas: 0.0009s | HTML: 0.0034s | TOTAL: 0.0104s | Rows: 50
+2025-12-04 13:30:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0058s | Pandas: 0.0003s | HTML: 0.0033s | TOTAL: 0.0094s | Rows: 50
+2025-12-04 13:30:28 | INFO | performance | Report: FeeChallanReport | SQL: 0.0034s | Pandas: 0.0004s | HTML: 0.0014s | TOTAL: 0.0052s | Rows: 50
+2025-12-04 13:30:29 | INFO | performance | Report: FeeChallanReport | SQL: 0.0058s | Pandas: 0.0005s | HTML: 0.0013s | TOTAL: 0.0077s | Rows: 50
+2025-12-04 13:30:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0007s | HTML: 0.0032s | TOTAL: 0.0102s | Rows: 50
+2025-12-04 13:30:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0033s | Pandas: 0.0006s | HTML: 0.0014s | TOTAL: 0.0054s | Rows: 50
+2025-12-04 13:30:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0009s | HTML: 0.0028s | TOTAL: 0.0101s | Rows: 50
+2025-12-04 13:30:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0042s | Pandas: 0.0009s | HTML: 0.0018s | TOTAL: 0.0070s | Rows: 50
+2025-12-04 13:30:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0005s | HTML: 0.0018s | TOTAL: 0.0067s | Rows: 50
+2025-12-04 13:30:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0009s | HTML: 0.0037s | TOTAL: 0.0109s | Rows: 50
+2025-12-04 13:30:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0009s | HTML: 0.0033s | TOTAL: 0.0106s | Rows: 50
+2025-12-04 13:30:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0039s | Pandas: 0.0005s | HTML: 0.0020s | TOTAL: 0.0063s | Rows: 50
+2025-12-04 13:30:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0053s | Pandas: 0.0005s | HTML: 0.0024s | TOTAL: 0.0082s | Rows: 50
+2025-12-04 13:30:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0031s | Pandas: 0.0007s | HTML: 0.0021s | TOTAL: 0.0060s | Rows: 50
+2025-12-04 13:30:35 | INFO | performance | Report: FeeChallanReport | SQL: 0.0072s | Pandas: 0.0011s | HTML: 0.0042s | TOTAL: 0.0125s | Rows: 50
+2025-12-04 13:30:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0015s | HTML: 0.0048s | TOTAL: 0.0126s | Rows: 50
+2025-12-04 13:30:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0058s | Pandas: 0.0005s | HTML: 0.0020s | TOTAL: 0.0084s | Rows: 50
+2025-12-04 13:30:58 | INFO | performance | Report: FeeChallanReport | SQL: 0.0037s | Pandas: 0.0007s | HTML: 0.0016s | TOTAL: 0.0060s | Rows: 50
+2025-12-04 13:34:52 | INFO | performance | Report: FeeChallanReport | SQL: 0.0055s | Pandas: 0.0004s | HTML: 0.0031s | TOTAL: 0.0091s | Rows: 50
+2025-12-04 13:34:57 | INFO | performance | Report: FeeChallanReport | SQL: 0.0044s | Pandas: 0.0009s | HTML: 0.0019s | TOTAL: 0.0074s | Rows: 50
+2025-12-04 13:35:00 | INFO | performance | Report: FeeChallanReport | SQL: 0.0061s | Pandas: 0.0009s | HTML: 0.0033s | TOTAL: 0.0104s | Rows: 50
+2025-12-04 13:35:00 | INFO | performance | Report: FeeChallanReport | SQL: 0.0055s | Pandas: 0.0004s | HTML: 0.0016s | TOTAL: 0.0076s | Rows: 50
+2025-12-04 13:35:01 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0003s | HTML: 0.0019s | TOTAL: 0.0066s | Rows: 50
+2025-12-04 13:35:01 | INFO | performance | Report: FeeChallanReport | SQL: 0.0051s | Pandas: 0.0008s | HTML: 0.0024s | TOTAL: 0.0083s | Rows: 50
+2025-12-04 13:35:02 | INFO | performance | Report: FeeChallanReport | SQL: 0.0051s | Pandas: 0.0006s | HTML: 0.0035s | TOTAL: 0.0092s | Rows: 50
+2025-12-04 13:35:02 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0009s | HTML: 0.0033s | TOTAL: 0.0116s | Rows: 50
+2025-12-04 13:35:03 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0008s | HTML: 0.0032s | TOTAL: 0.0104s | Rows: 50
+2025-12-04 13:35:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0046s | Pandas: 0.0007s | HTML: 0.0022s | TOTAL: 0.0076s | Rows: 50
+2025-12-04 13:35:07 | INFO | performance | Report: FeeChallanReport | SQL: 0.0060s | Pandas: 0.0008s | HTML: 0.0043s | TOTAL: 0.0112s | Rows: 50
+2025-12-04 13:35:07 | INFO | performance | Report: FeeChallanReport | SQL: 0.0075s | Pandas: 0.0005s | HTML: 0.0024s | TOTAL: 0.0104s | Rows: 50
+2025-12-04 13:35:20 | INFO | performance | Report: FeeChallanReport | SQL: 0.0039s | Pandas: 0.0005s | HTML: 0.0015s | TOTAL: 0.0058s | Rows: 50
+2025-12-04 13:35:45 | INFO | performance | Report: FeeChallanReport | SQL: 0.0044s | Pandas: 0.0008s | HTML: 0.0032s | TOTAL: 0.0084s | Rows: 50
+2025-12-04 13:50:04 | INFO | performance | Report: FeeChallanReport | SQL: 0.0069s | Pandas: 0.0008s | HTML: 0.0026s | TOTAL: 0.0105s | Rows: 50
+2025-12-04 14:24:59 | INFO | performance | Report: FeeChallanReport | SQL: 4.1244s | Pandas: 0.0010s | HTML: 0.0073s | TOTAL: 4.1328s | Rows: 4
+2025-12-04 14:25:28 | INFO | performance | Report: FeeChallanReport | SQL: 13.9051s | Pandas: 0.0018s | HTML: 0.0050s | TOTAL: 13.9120s | Rows: 50
+2025-12-04 14:25:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0247s | Pandas: 0.0021s | HTML: 0.0101s | TOTAL: 0.0371s | Rows: 200
+2025-12-04 14:31:08 | INFO | performance | Report: FeeChallanReport | SQL: 14.2727s | Pandas: 0.0010s | HTML: 0.0040s | TOTAL: 14.2778s | Rows: 50
+2025-12-04 14:31:19 | INFO | performance | Report: FeeChallanReport | SQL: 0.0664s | Pandas: 0.0024s | HTML: 0.0150s | TOTAL: 0.0840s | Rows: 389
+2025-12-04 14:32:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0090s | Pandas: 0.0012s | HTML: 0.0040s | TOTAL: 0.0143s | Rows: 25
+2025-12-04 14:32:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0096s | Pandas: 0.0012s | HTML: 0.0052s | TOTAL: 0.0162s | Rows: 50
+2025-12-04 14:32:25 | INFO | performance | Report: FeeChallanReport | SQL: 16.7383s | Pandas: 0.0004s | HTML: 0.0016s | TOTAL: 16.7403s | Rows: 50
+2025-12-04 14:32:34 | INFO | performance | Report: FeeChallanReport | SQL: 1.2711s | Pandas: 0.1359s | HTML: 0.8547s | TOTAL: 2.2719s | Rows: 28161
+2025-12-04 14:40:13 | INFO | performance | Report: FeeChallanReport | SQL: 3.3211s | Pandas: 0.0008s | HTML: 0.0025s | TOTAL: 3.3244s | Rows: 4
+2025-12-04 14:40:19 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0012s | HTML: 0.0024s | TOTAL: 0.0102s | Rows: 4
+2025-12-04 14:40:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0034s | Pandas: 0.0004s | HTML: 0.0013s | TOTAL: 0.0052s | Rows: 4
+2025-12-04 14:40:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0024s | Pandas: 0.0004s | HTML: 0.0012s | TOTAL: 0.0040s | Rows: 4
+2025-12-04 14:53:36 | INFO | performance | Report: FeeChallanReport | SQL: 4.3188s | Pandas: 0.0005s | HTML: 0.0043s | TOTAL: 4.3236s | Rows: 4
+2025-12-04 14:54:02 | INFO | performance | Report: FeeChallanReport | SQL: 0.0074s | Pandas: 0.0011s | HTML: 0.0035s | TOTAL: 0.0121s | Rows: 4
+2025-12-04 14:54:02 | INFO | performance | Report: FeeChallanReport | SQL: 0.0068s | Pandas: 0.0011s | HTML: 0.0038s | TOTAL: 0.0118s | Rows: 4
+2025-12-04 14:54:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0013s | HTML: 0.0040s | TOTAL: 0.0119s | Rows: 4
+2025-12-04 14:54:08 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0010s | HTML: 0.0034s | TOTAL: 0.0109s | Rows: 4
+2025-12-04 14:54:08 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0010s | HTML: 0.0041s | TOTAL: 0.0117s | Rows: 4
+2025-12-04 14:54:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0012s | HTML: 0.0033s | TOTAL: 0.0110s | Rows: 4
+2025-12-04 14:54:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0012s | HTML: 0.0035s | TOTAL: 0.0115s | Rows: 4
+2025-12-04 14:54:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0010s | HTML: 0.0031s | TOTAL: 0.0106s | Rows: 4
+2025-12-04 14:54:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0086s | Pandas: 0.0015s | HTML: 0.0041s | TOTAL: 0.0144s | Rows: 4
+2025-12-04 14:56:03 | INFO | performance | Report: FeeChallanReport | SQL: 0.0086s | Pandas: 0.0010s | HTML: 0.0023s | TOTAL: 0.0120s | Rows: 4
+2025-12-04 14:56:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0011s | HTML: 0.0035s | TOTAL: 0.0120s | Rows: 4
+2025-12-04 15:01:32 | INFO | performance | Report: FeeChallanReport | SQL: 6.0413s | Pandas: 0.0006s | HTML: 0.0057s | TOTAL: 6.0477s | Rows: 4
+2025-12-04 15:22:01 | INFO | performance | Report: FeeChallanReport | SQL: 4.2768s | Pandas: 0.0007s | HTML: 0.0040s | TOTAL: 4.2815s | Rows: 4
+2025-12-04 15:27:48 | INFO | performance | Report: FeeChallanReport | SQL: 3.5210s | Pandas: 0.0007s | HTML: 0.0038s | TOTAL: 3.5255s | Rows: 4
+2025-12-04 15:28:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0009s | HTML: 0.0043s | TOTAL: 0.0119s | Rows: 4
+2025-12-04 15:41:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0075s | Pandas: 0.0010s | HTML: 0.0033s | TOTAL: 0.0119s | Rows: 4
+2025-12-04 15:41:24 | INFO | performance | Report: FeeChallanReport | SQL: 3.6985s | Pandas: 0.0012s | HTML: 0.0033s | TOTAL: 3.7032s | Rows: 6
+2025-12-04 15:41:43 | INFO | performance | Report: FeeChallanReport | SQL: 2.1049s | Pandas: 0.0001s | HTML: 0.0011s | TOTAL: 2.1061s | Rows: 0
+2025-12-04 15:41:48 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0010s | HTML: 0.0042s | TOTAL: 0.0115s | Rows: 4
+2025-12-04 15:48:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0082s | Pandas: 0.0011s | HTML: 0.0036s | TOTAL: 0.0130s | Rows: 4
+2025-12-04 15:49:30 | INFO | performance | Report: FeeChallanReport | SQL: 4.6850s | Pandas: 0.0011s | HTML: 0.0036s | TOTAL: 4.6898s | Rows: 23
+2025-12-04 15:54:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0056s | Pandas: 0.0008s | HTML: 0.0026s | TOTAL: 0.0091s | Rows: 4
+2025-12-04 15:54:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0035s | Pandas: 0.0006s | HTML: 0.0016s | TOTAL: 0.0057s | Rows: 4
+2025-12-04 15:57:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0056s | Pandas: 0.0008s | HTML: 0.0025s | TOTAL: 0.0090s | Rows: 4
+2025-12-04 16:00:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0074s | Pandas: 0.0011s | HTML: 0.0033s | TOTAL: 0.0118s | Rows: 4
+2025-12-04 16:03:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0153s | Pandas: 0.0011s | HTML: 0.0032s | TOTAL: 0.0197s | Rows: 4
+2025-12-04 16:04:11 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0007s | HTML: 0.0020s | TOTAL: 0.0094s | Rows: 4
+2025-12-04 16:04:44 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0011s | HTML: 0.0038s | TOTAL: 0.0119s | Rows: 4
+2025-12-04 16:04:51 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0011s | HTML: 0.0030s | TOTAL: 0.0106s | Rows: 4
+2025-12-04 16:05:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0078s | Pandas: 0.0012s | HTML: 0.0036s | TOTAL: 0.0127s | Rows: 4
+2025-12-04 16:05:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0076s | Pandas: 0.0012s | HTML: 0.0033s | TOTAL: 0.0121s | Rows: 4
+2025-12-04 16:05:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0011s | HTML: 0.0032s | TOTAL: 0.0109s | Rows: 4
+2025-12-04 16:05:59 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0012s | HTML: 0.0034s | TOTAL: 0.0116s | Rows: 4
+2025-12-04 16:06:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0010s | HTML: 0.0032s | TOTAL: 0.0106s | Rows: 4
+2025-12-04 16:06:22 | INFO | performance | Report: FeeChallanReport | SQL: 0.0079s | Pandas: 0.0015s | HTML: 0.0031s | TOTAL: 0.0126s | Rows: 4
+2025-12-04 16:06:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0089s | Pandas: 0.0015s | HTML: 0.0043s | TOTAL: 0.0149s | Rows: 4
+2025-12-04 16:06:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0067s | Pandas: 0.0011s | HTML: 0.0033s | TOTAL: 0.0111s | Rows: 4
+2025-12-04 16:06:41 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0010s | HTML: 0.0036s | TOTAL: 0.0113s | Rows: 4
+2025-12-04 16:06:46 | INFO | performance | Report: FeeChallanReport | SQL: 0.0103s | Pandas: 0.0019s | HTML: 0.0051s | TOTAL: 0.0174s | Rows: 4
+2025-12-04 16:06:50 | INFO | performance | Report: FeeChallanReport | SQL: 0.0057s | Pandas: 0.0011s | HTML: 0.0029s | TOTAL: 0.0098s | Rows: 4
+2025-12-04 16:06:57 | INFO | performance | Report: FeeChallanReport | SQL: 0.0056s | Pandas: 0.0006s | HTML: 0.0025s | TOTAL: 0.0088s | Rows: 4
+2025-12-04 16:07:02 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0011s | HTML: 0.0033s | TOTAL: 0.0109s | Rows: 4
+2025-12-04 16:07:11 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0013s | HTML: 0.0033s | TOTAL: 0.0112s | Rows: 4
+2025-12-04 16:12:46 | INFO | performance | Report: FeeChallanReport | SQL: 0.0077s | Pandas: 0.0011s | HTML: 0.0034s | TOTAL: 0.0122s | Rows: 4
+2025-12-04 16:12:59 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0010s | HTML: 0.0033s | TOTAL: 0.0111s | Rows: 4
+2025-12-04 16:13:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0067s | Pandas: 0.0011s | HTML: 0.0033s | TOTAL: 0.0111s | Rows: 4
+2025-12-04 16:13:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0011s | HTML: 0.0035s | TOTAL: 0.0120s | Rows: 4
+2025-12-04 16:13:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0107s | Pandas: 0.0016s | HTML: 0.0051s | TOTAL: 0.0176s | Rows: 4
+2025-12-04 16:13:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0084s | Pandas: 0.0017s | HTML: 0.0045s | TOTAL: 0.0147s | Rows: 4
+2025-12-04 16:14:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0060s | Pandas: 0.0011s | HTML: 0.0031s | TOTAL: 0.0103s | Rows: 4
+2025-12-04 16:14:13 | INFO | performance | Report: FeeChallanReport | SQL: 0.0072s | Pandas: 0.0016s | HTML: 0.0034s | TOTAL: 0.0123s | Rows: 4
+2025-12-04 16:16:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0086s | Pandas: 0.0017s | HTML: 0.0026s | TOTAL: 0.0130s | Rows: 4
+2025-12-04 16:17:08 | INFO | performance | Report: FeeChallanReport | SQL: 13.3184s | Pandas: 0.0012s | HTML: 0.0045s | TOTAL: 13.3243s | Rows: 50
+2025-12-04 16:26:13 | INFO | performance | Report: FeeChallanReport | SQL: 4.1032s | Pandas: 0.0011s | HTML: 0.0079s | TOTAL: 4.1122s | Rows: 4
+2025-12-04 16:26:57 | INFO | performance | Report: FeeChallanReport | SQL: 13.3970s | Pandas: 0.0011s | HTML: 0.0050s | TOTAL: 13.4032s | Rows: 50
+2025-12-04 16:27:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0083s | Pandas: 0.0009s | HTML: 0.0037s | TOTAL: 0.0131s | Rows: 50
+2025-12-04 16:27:42 | INFO | performance | Report: FeeChallanReport | SQL: 0.0129s | Pandas: 0.0018s | HTML: 0.0062s | TOTAL: 0.0210s | Rows: 50
+2025-12-04 16:32:23 | INFO | performance | Report: FeeChallanReport | SQL: 12.3706s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 12.3765s | Rows: 50
+2025-12-04 16:32:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0097s | Pandas: 0.0011s | HTML: 0.0042s | TOTAL: 0.0151s | Rows: 35
+2025-12-04 16:32:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0120s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 0.0180s | Rows: 50
+2025-12-04 16:32:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0102s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 0.0160s | Rows: 50
+2025-12-04 16:32:44 | INFO | performance | Report: FeeChallanReport | SQL: 0.0103s | Pandas: 0.0012s | HTML: 0.0057s | TOTAL: 0.0173s | Rows: 50
+2025-12-04 16:32:44 | INFO | performance | Report: FeeChallanReport | SQL: 0.0365s | Pandas: 0.0018s | HTML: 0.0047s | TOTAL: 0.0431s | Rows: 50
+2025-12-04 16:32:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0095s | Pandas: 0.0013s | HTML: 0.0054s | TOTAL: 0.0163s | Rows: 50
+2025-12-04 16:32:58 | INFO | performance | Report: FeeChallanReport | SQL: 0.0099s | Pandas: 0.0014s | HTML: 0.0047s | TOTAL: 0.0160s | Rows: 50
+2025-12-04 16:33:04 | INFO | performance | Report: FeeChallanReport | SQL: 0.0092s | Pandas: 0.0013s | HTML: 0.0052s | TOTAL: 0.0158s | Rows: 50
+2025-12-04 16:33:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0105s | Pandas: 0.0015s | HTML: 0.0046s | TOTAL: 0.0166s | Rows: 50
+2025-12-04 16:33:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0094s | Pandas: 0.0011s | HTML: 0.0048s | TOTAL: 0.0155s | Rows: 50
+2025-12-04 16:33:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0087s | Pandas: 0.0011s | HTML: 0.0049s | TOTAL: 0.0148s | Rows: 50
+2025-12-04 16:33:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0011s | HTML: 0.0046s | TOTAL: 0.0150s | Rows: 50
+2025-12-04 16:33:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0095s | Pandas: 0.0012s | HTML: 0.0047s | TOTAL: 0.0155s | Rows: 50
+2025-12-04 16:33:12 | INFO | performance | Report: FeeChallanReport | SQL: 0.0095s | Pandas: 0.0012s | HTML: 0.0049s | TOTAL: 0.0157s | Rows: 50
+2025-12-04 16:33:12 | INFO | performance | Report: FeeChallanReport | SQL: 0.0109s | Pandas: 0.0014s | HTML: 0.0049s | TOTAL: 0.0174s | Rows: 50
+2025-12-04 16:33:13 | INFO | performance | Report: FeeChallanReport | SQL: 0.0111s | Pandas: 0.0012s | HTML: 0.0049s | TOTAL: 0.0173s | Rows: 50
+2025-12-04 16:33:13 | INFO | performance | Report: FeeChallanReport | SQL: 0.0131s | Pandas: 0.0017s | HTML: 0.0058s | TOTAL: 0.0207s | Rows: 50
+2025-12-04 16:33:15 | INFO | performance | Report: FeeChallanReport | SQL: 0.0103s | Pandas: 0.0011s | HTML: 0.0046s | TOTAL: 0.0161s | Rows: 50
+2025-12-04 16:33:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0107s | Pandas: 0.0012s | HTML: 0.0037s | TOTAL: 0.0156s | Rows: 50
+2025-12-04 16:33:17 | INFO | performance | Report: FeeChallanReport | SQL: 0.0095s | Pandas: 0.0011s | HTML: 0.0047s | TOTAL: 0.0154s | Rows: 50
+2025-12-04 16:33:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0093s | Pandas: 0.0012s | HTML: 0.0045s | TOTAL: 0.0151s | Rows: 50
+2025-12-04 16:33:19 | INFO | performance | Report: FeeChallanReport | SQL: 0.0137s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 0.0196s | Rows: 50
+2025-12-04 16:33:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0096s | Pandas: 0.0014s | HTML: 0.0045s | TOTAL: 0.0156s | Rows: 50
+2025-12-04 16:33:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0120s | Pandas: 0.0012s | HTML: 0.0046s | TOTAL: 0.0178s | Rows: 50
+2025-12-04 16:33:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0103s | Pandas: 0.0013s | HTML: 0.0047s | TOTAL: 0.0164s | Rows: 50
+2025-12-04 16:33:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0095s | Pandas: 0.0013s | HTML: 0.0076s | TOTAL: 0.0185s | Rows: 50
+2025-12-04 16:33:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0011s | HTML: 0.0045s | TOTAL: 0.0149s | Rows: 50
+2025-12-04 16:33:28 | INFO | performance | Report: FeeChallanReport | SQL: 0.0090s | Pandas: 0.0012s | HTML: 0.0045s | TOTAL: 0.0148s | Rows: 50
+2025-12-04 16:37:57 | INFO | performance | Report: FeeChallanReport | SQL: 0.0075s | Pandas: 0.0009s | HTML: 0.0091s | TOTAL: 0.0175s | Rows: 50
+2025-12-04 16:38:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0036s | Pandas: 0.0007s | HTML: 0.0026s | TOTAL: 0.0070s | Rows: 50
+2025-12-04 16:38:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0069s | Pandas: 0.0009s | HTML: 0.0039s | TOTAL: 0.0118s | Rows: 50
+2025-12-04 16:38:11 | INFO | performance | Report: FeeChallanReport | SQL: 0.0069s | Pandas: 0.0009s | HTML: 0.0039s | TOTAL: 0.0117s | Rows: 50
+2025-12-04 16:38:15 | INFO | performance | Report: FeeChallanReport | SQL: 0.0036s | Pandas: 0.0007s | HTML: 0.0024s | TOTAL: 0.0067s | Rows: 50
+2025-12-04 16:38:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0067s | Pandas: 0.0008s | HTML: 0.0032s | TOTAL: 0.0108s | Rows: 50
+2025-12-04 16:38:17 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0008s | HTML: 0.0026s | TOTAL: 0.0096s | Rows: 50
+2025-12-04 16:38:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0039s | Pandas: 0.0003s | HTML: 0.0013s | TOTAL: 0.0056s | Rows: 50
+2025-12-04 16:38:19 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0007s | HTML: 0.0034s | TOTAL: 0.0084s | Rows: 50
+2025-12-04 16:38:20 | INFO | performance | Report: FeeChallanReport | SQL: 0.0032s | Pandas: 0.0003s | HTML: 0.0019s | TOTAL: 0.0054s | Rows: 50
+2025-12-04 16:38:21 | INFO | performance | Report: FeeChallanReport | SQL: 0.0056s | Pandas: 0.0003s | HTML: 0.0022s | TOTAL: 0.0082s | Rows: 50
+2025-12-04 16:38:21 | INFO | performance | Report: FeeChallanReport | SQL: 0.0040s | Pandas: 0.0005s | HTML: 0.0015s | TOTAL: 0.0061s | Rows: 50
+2025-12-04 16:38:21 | INFO | performance | Report: FeeChallanReport | SQL: 0.0027s | Pandas: 0.0003s | HTML: 0.0020s | TOTAL: 0.0051s | Rows: 50
+2025-12-04 16:41:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0009s | HTML: 0.0039s | TOTAL: 0.0118s | Rows: 50
+2025-12-04 16:41:20 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0004s | HTML: 0.0018s | TOTAL: 0.0067s | Rows: 50
+2025-12-04 16:41:21 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0008s | HTML: 0.0041s | TOTAL: 0.0113s | Rows: 50
+2025-12-04 16:41:22 | INFO | performance | Report: FeeChallanReport | SQL: 0.0068s | Pandas: 0.0009s | HTML: 0.0035s | TOTAL: 0.0112s | Rows: 50
+2025-12-04 16:41:24 | INFO | performance | Report: FeeChallanReport | SQL: 0.0034s | Pandas: 0.0005s | HTML: 0.0018s | TOTAL: 0.0057s | Rows: 50
+2025-12-04 16:41:28 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0009s | HTML: 0.0033s | TOTAL: 0.0086s | Rows: 50
+2025-12-04 16:41:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0029s | Pandas: 0.0003s | HTML: 0.0019s | TOTAL: 0.0051s | Rows: 50
+2025-12-04 16:41:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0074s | Pandas: 0.0009s | HTML: 0.0035s | TOTAL: 0.0119s | Rows: 50
+2025-12-04 16:41:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0006s | HTML: 0.0021s | TOTAL: 0.0070s | Rows: 50
+2025-12-04 16:41:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0009s | HTML: 0.0038s | TOTAL: 0.0121s | Rows: 50
+2025-12-04 16:41:37 | INFO | performance | Report: FeeChallanReport | SQL: 0.0040s | Pandas: 0.0006s | HTML: 0.0022s | TOTAL: 0.0069s | Rows: 50
+2025-12-04 16:41:38 | INFO | performance | Report: FeeChallanReport | SQL: 0.0069s | Pandas: 0.0008s | HTML: 0.0036s | TOTAL: 0.0114s | Rows: 50
+2025-12-04 16:41:38 | INFO | performance | Report: FeeChallanReport | SQL: 0.0038s | Pandas: 0.0008s | HTML: 0.0021s | TOTAL: 0.0068s | Rows: 50
+2025-12-04 16:41:39 | INFO | performance | Report: FeeChallanReport | SQL: 0.0059s | Pandas: 0.0003s | HTML: 0.0029s | TOTAL: 0.0091s | Rows: 50
+2025-12-04 16:41:39 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0008s | HTML: 0.0033s | TOTAL: 0.0107s | Rows: 50
+2025-12-04 16:41:39 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0009s | HTML: 0.0035s | TOTAL: 0.0117s | Rows: 50
+2025-12-04 16:41:40 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0008s | HTML: 0.0031s | TOTAL: 0.0102s | Rows: 50
+2025-12-04 16:47:28 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0009s | HTML: 0.0029s | TOTAL: 0.0111s | Rows: 50
+2025-12-04 16:47:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0029s | Pandas: 0.0004s | HTML: 0.0013s | TOTAL: 0.0047s | Rows: 50
+2025-12-04 16:47:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0010s | HTML: 0.0027s | TOTAL: 0.0100s | Rows: 50
+2025-12-04 16:47:42 | INFO | performance | Report: FeeChallanReport | SQL: 0.0048s | Pandas: 0.0006s | HTML: 0.0019s | TOTAL: 0.0074s | Rows: 50
+2025-12-04 16:47:42 | INFO | performance | Report: FeeChallanReport | SQL: 0.0068s | Pandas: 0.0009s | HTML: 0.0033s | TOTAL: 0.0110s | Rows: 50
+2025-12-04 16:50:21 | INFO | performance | Report: FeeChallanReport | SQL: 0.0101s | Pandas: 0.0003s | HTML: 0.0024s | TOTAL: 0.0129s | Rows: 50
+2025-12-04 16:58:02 | INFO | performance | Report: FeeChallanReport | SQL: 12.7255s | Pandas: 0.0015s | HTML: 0.0063s | TOTAL: 12.7334s | Rows: 50
+2025-12-04 17:15:43 | INFO | performance | Report: FeeChallanReport | SQL: 6.2239s | Pandas: 0.0008s | HTML: 0.0064s | TOTAL: 6.2311s | Rows: 29
+2025-12-04 17:15:43 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0240s
+2025-12-04 17:18:12 | INFO | performance | Report: FeeChallanReport | SQL: 0.0044s | Pandas: 0.0011s | HTML: 0.0030s | TOTAL: 0.0086s | Rows: 29
+2025-12-04 17:18:12 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0098s
+2025-12-04 17:21:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0025s | Pandas: 0.0005s | HTML: 0.0015s | TOTAL: 0.0045s | Rows: 29
+2025-12-04 17:21:26 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0085s
+2025-12-04 17:22:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0020s | Pandas: 0.0004s | HTML: 0.0015s | TOTAL: 0.0039s | Rows: 29
+2025-12-04 17:22:09 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0065s
+2025-12-04 17:22:44 | INFO | performance | Report: FeeChallanReport | SQL: 4.9730s | Pandas: 0.0241s | HTML: 0.1302s | TOTAL: 5.1294s | Rows: 10000
+2025-12-04 17:22:47 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 2.6388s
+2025-12-04 17:22:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.2154s | Pandas: 0.0258s | HTML: 0.1523s | TOTAL: 0.3953s | Rows: 10000
+2025-12-04 17:22:59 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 2.6251s
+2025-12-04 17:28:21 | INFO | performance | Report: FeeChallanReport | SQL: 9.8222s | Pandas: 0.0459s | HTML: 0.3212s | TOTAL: 10.1928s | Rows: 10000
+2025-12-04 17:28:25 | INFO | performance | Report: FeeChallanReport | SQL: 1.2790s | Pandas: 0.2771s | HTML: 0.6393s | TOTAL: 2.1985s | Rows: 10000
+2025-12-04 17:28:33 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 11.4635s
+2025-12-04 17:28:34 | INFO | performance | Report: FeeChallanReport | SQL: 1.6800s | Pandas: 0.3466s | HTML: 0.7494s | TOTAL: 2.7790s | Rows: 10000
+2025-12-04 17:28:37 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 11.2313s
+2025-12-04 17:28:40 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 5.8742s
+2025-12-04 17:29:30 | INFO | performance | Report: FeeChallanReport | SQL: 2.2161s | Pandas: 0.0009s | HTML: 0.0033s | TOTAL: 2.2204s | Rows: 2
+2025-12-04 17:29:30 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0046s
+2025-12-04 17:29:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0096s | Pandas: 0.0015s | HTML: 0.0043s | TOTAL: 0.0156s | Rows: 2
+2025-12-04 17:29:31 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0061s
+2025-12-04 17:30:21 | INFO | performance | Report: FeeChallanReport | SQL: 2.1881s | Pandas: 0.0010s | HTML: 0.0034s | TOTAL: 2.1925s | Rows: 4
+2025-12-04 17:30:21 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0061s
+2025-12-04 17:30:21 | INFO | performance | Report: FeeChallanReport | SQL: 0.0075s | Pandas: 0.0011s | HTML: 0.0039s | TOTAL: 0.0126s | Rows: 4
+2025-12-04 17:30:21 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0063s
+2025-12-04 17:32:46 | INFO | performance | Report: FeeChallanReport | SQL: 3.9219s | Pandas: 0.0012s | HTML: 0.0034s | TOTAL: 3.9267s | Rows: 6
+2025-12-04 17:35:59 | INFO | performance | Report: FeeChallanReport | SQL: 3.1015s | Pandas: 0.0020s | HTML: 0.0160s | TOTAL: 3.1197s | Rows: 4
+2025-12-04 17:35:59 | ERROR | performance | Failed to generate PDF after 0.0472s: "['Semester'] not in index"
+Traceback (most recent call last):
+  File "D:\projects\fee challan reporting server\app\services\pdf_service.py", line 37, in generate_fee_challan_pdf
+    df = df[columns]
+         ~~^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Semester'] not in index"
+2025-12-04 17:40:37 | INFO | performance | Report: FeeChallanReport | SQL: 2.6276s | Pandas: 0.0004s | HTML: 0.0041s | TOTAL: 2.6321s | Rows: 4
+2025-12-04 17:40:37 | ERROR | performance | Failed to generate PDF after 0.0558s: 
+Traceback (most recent call last):
+  File "D:\projects\fee challan reporting server\app\services\pdf_service.py", line 118, in generate_fee_challan_pdf
+    doc.build(elements)
+    ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 1322, in build
+    BaseDocTemplate.build(self,flowables, canvasmaker=canvasmaker)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 1083, in build
+    self.handle_flowable(flowables)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 932, in handle_flowable
+    if frame.add(f, canv, trySplit=self.allowSplitting):
+       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\frames.py", line 158, in _add
+    w, h = flowable.wrap(aW, h)
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 1354, in wrap
+    self._calc(availWidth, availHeight)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 724, in _calc
+    W = self._calcPreliminaryWidths(availWidth) #widths
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 817, in _calcPreliminaryWidths
+    assert isinstance(w,(int,float))
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError
+2025-12-04 17:40:54 | INFO | performance | Report: FeeChallanReport | SQL: 2.3994s | Pandas: 0.0004s | HTML: 0.0037s | TOTAL: 2.4035s | Rows: 4
+2025-12-04 17:40:54 | ERROR | performance | Failed to generate PDF after 0.0097s: 
+Traceback (most recent call last):
+  File "D:\projects\fee challan reporting server\app\services\pdf_service.py", line 118, in generate_fee_challan_pdf
+    doc.build(elements)
+    ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 1322, in build
+    BaseDocTemplate.build(self,flowables, canvasmaker=canvasmaker)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 1083, in build
+    self.handle_flowable(flowables)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 932, in handle_flowable
+    if frame.add(f, canv, trySplit=self.allowSplitting):
+       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\frames.py", line 158, in _add
+    w, h = flowable.wrap(aW, h)
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 1354, in wrap
+    self._calc(availWidth, availHeight)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 724, in _calc
+    W = self._calcPreliminaryWidths(availWidth) #widths
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 817, in _calcPreliminaryWidths
+    assert isinstance(w,(int,float))
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError
+2025-12-04 17:42:54 | INFO | performance | Report: FeeChallanReport | SQL: 2.6801s | Pandas: 0.0005s | HTML: 0.0050s | TOTAL: 2.6856s | Rows: 4
+2025-12-04 17:42:54 | ERROR | performance | Failed to generate PDF after 0.0504s: 
+Traceback (most recent call last):
+  File "D:\projects\fee challan reporting server\app\services\pdf_service.py", line 112, in generate_fee_challan_pdf
+    doc.build(elements)
+    ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 1322, in build
+    BaseDocTemplate.build(self,flowables, canvasmaker=canvasmaker)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 1083, in build
+    self.handle_flowable(flowables)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\doctemplate.py", line 932, in handle_flowable
+    if frame.add(f, canv, trySplit=self.allowSplitting):
+       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\frames.py", line 158, in _add
+    w, h = flowable.wrap(aW, h)
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 1354, in wrap
+    self._calc(availWidth, availHeight)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 724, in _calc
+    W = self._calcPreliminaryWidths(availWidth) #widths
+  File "C:\Users\DELL\AppData\Roaming\Python\Python313\site-packages\reportlab\platypus\tables.py", line 817, in _calcPreliminaryWidths
+    assert isinstance(w,(int,float))
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError
+2025-12-04 17:45:29 | INFO | performance | Report: FeeChallanReport | SQL: 2.7342s | Pandas: 0.0005s | HTML: 0.0046s | TOTAL: 2.7393s | Rows: 4
+2025-12-04 17:45:29 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0213s | Rows: 4
+2025-12-04 17:45:31 | INFO | performance | Report: FeeChallanReport | SQL: 0.0029s | Pandas: 0.0004s | HTML: 0.0014s | TOTAL: 0.0047s | Rows: 4
+2025-12-04 17:45:31 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0187s | Rows: 4
+2025-12-04 17:55:31 | INFO | performance | Report: FeeChallanReport | SQL: 2.8032s | Pandas: 0.0011s | HTML: 0.0095s | TOTAL: 2.8139s | Rows: 4
+2025-12-04 17:55:31 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0628s | Rows: 4 | Columns: 19
+2025-12-04 17:55:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0079s | Pandas: 0.0018s | HTML: 0.0052s | TOTAL: 0.0151s | Rows: 4
+2025-12-04 17:55:34 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.1058s | Rows: 4 | Columns: 19
+2025-12-04 18:02:06 | INFO | performance | Report: FeeChallanReport | SQL: 4.8874s | Pandas: 0.0019s | HTML: 0.0118s | TOTAL: 4.9014s | Rows: 7
+2025-12-04 18:02:08 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0011s | HTML: 0.0038s | TOTAL: 0.0115s | Rows: 7
+2025-12-04 18:02:08 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.1609s | Rows: 7 | Columns: 19
+2025-12-04 18:02:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0068s | Pandas: 0.0011s | HTML: 0.0052s | TOTAL: 0.0132s | Rows: 7
+2025-12-04 18:02:09 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.1713s | Rows: 7 | Columns: 19
+2025-12-04 18:11:36 | INFO | performance | Report: FeeChallanReport | SQL: 4.6806s | Pandas: 0.0004s | HTML: 0.0045s | TOTAL: 4.6855s | Rows: 7
+2025-12-04 18:11:36 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0541s | Rows: 7 | Columns: 19
+2025-12-04 18:11:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0023s | Pandas: 0.0004s | HTML: 0.0013s | TOTAL: 0.0040s | Rows: 7
+2025-12-04 18:11:36 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0499s | Rows: 7 | Columns: 19
+2025-12-04 18:11:57 | INFO | performance | Report: FeeChallanReport | SQL: 0.0078s | Pandas: 0.0008s | HTML: 0.0060s | TOTAL: 0.0147s | Rows: 7
+2025-12-04 18:11:58 | INFO | performance | Excel generated successfully: D:\projects\fee challan reporting server\exports\fee_challan_report.xlsx | Rows: 7 | Columns: 19
+2025-12-04 18:14:01 | INFO | performance | Report: FeeChallanReport | SQL: 0.0086s | Pandas: 0.0012s | HTML: 0.0049s | TOTAL: 0.0148s | Rows: 7
+2025-12-04 18:14:01 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.1707s | Rows: 7 | Columns: 19
+2025-12-04 18:14:46 | INFO | performance | Report: FeeChallanReport | SQL: 2.1620s | Pandas: 0.0001s | HTML: 0.0011s | TOTAL: 2.1632s | Rows: 0
+2025-12-04 18:14:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0081s | Pandas: 0.0014s | HTML: 0.0029s | TOTAL: 0.0125s | Rows: 7
+2025-12-04 18:14:57 | INFO | performance | Report: FeeChallanReport | SQL: 0.0078s | Pandas: 0.0014s | HTML: 0.0041s | TOTAL: 0.0134s | Rows: 7
+2025-12-04 18:14:57 | INFO | performance | Excel generated successfully: D:\projects\fee challan reporting server\exports\fee_challan_report.xlsx | Rows: 7 | Columns: 19
+2025-12-04 18:17:57 | INFO | performance | Report: FeeChallanReport | SQL: 4.8447s | Pandas: 0.0015s | HTML: 0.0160s | TOTAL: 4.8624s | Rows: 7
+2025-12-04 18:17:57 | INFO | performance | CSV generated successfully: D:\projects\fee challan reporting server\exports\fee_challan_report.csv | Rows: 7 | Columns: 19
+2025-12-04 18:18:57 | INFO | performance | Report: FeeChallanReport | SQL: 0.0054s | Pandas: 0.0008s | HTML: 0.0027s | TOTAL: 0.0091s | Rows: 7
+2025-12-04 18:18:57 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.0774s | Rows: 7 | Columns: 19
+2025-12-04 18:19:42 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0013s | HTML: 0.0035s | TOTAL: 0.0119s | Rows: 7
+2025-12-04 18:19:43 | INFO | performance | Report: FeeChallanReport | SQL: 0.0082s | Pandas: 0.0011s | HTML: 0.0050s | TOTAL: 0.0144s | Rows: 7
+2025-12-04 18:19:43 | INFO | performance | CSV generated successfully: D:\projects\fee challan reporting server\exports\fee_challan_report.csv | Rows: 7 | Columns: 19
+2025-12-04 21:28:29 | INFO | performance | Report: FeeChallanReport | SQL: 4.6654s | Pandas: 0.0019s | HTML: 0.0128s | TOTAL: 4.6802s | Rows: 4
+2025-12-04 21:28:29 | INFO | performance | CSV generated successfully: D:\projects\fee challan reporting server\exports\fee_challan_report.csv | Rows: 4 | Columns: 19
+2025-12-04 21:28:54 | INFO | performance | Report: FeeChallanReport | SQL: 3.7524s | Pandas: 0.0011s | HTML: 0.0035s | TOTAL: 3.7571s | Rows: 6
+2025-12-04 21:28:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0011s | HTML: 0.0037s | TOTAL: 0.0118s | Rows: 6
+2025-12-04 21:28:56 | INFO | performance | Excel generated (in memory) | Rows: 6 | Cols: 19
+2025-12-04 21:29:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0011s | HTML: 0.0035s | TOTAL: 0.0117s | Rows: 6
+2025-12-04 21:29:09 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.1628s | Rows: 6 | Columns: 19
+2025-12-04 21:29:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.0069s | Pandas: 0.0010s | HTML: 0.0040s | TOTAL: 0.0120s | Rows: 6
+2025-12-04 21:29:09 | INFO | performance | PDF generated successfully: fee_challan_report.pdf | Time taken: 0.1474s | Rows: 6 | Columns: 19
+2025-12-04 21:29:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0047s | Pandas: 0.0006s | HTML: 0.0020s | TOTAL: 0.0074s | Rows: 6
+2025-12-04 21:29:32 | INFO | performance | Excel generated (in memory) | Rows: 6 | Cols: 19
+2025-12-04 21:31:33 | INFO | performance | Report: FeeChallanReport | SQL: 4.8571s | Pandas: 0.0012s | HTML: 0.0078s | TOTAL: 4.8661s | Rows: 6
+2025-12-04 21:31:35 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0015s | HTML: 0.0035s | TOTAL: 0.0114s | Rows: 6
+2025-12-04 21:31:35 | INFO | performance | CSV generated (in memory) | Rows: 6 | Columns: 19
+2025-12-05 13:22:41 | INFO | performance | Report: FeeChallanReport | SQL: 4.6263s | Pandas: 0.0004s | HTML: 0.0026s | TOTAL: 4.6292s | Rows: 6
+2025-12-05 13:22:43 | INFO | performance | Report: FeeChallanReport | SQL: 0.0039s | Pandas: 0.0007s | HTML: 0.0018s | TOTAL: 0.0065s | Rows: 6
+2025-12-05 13:22:44 | INFO | performance | Report: FeeChallanReport | SQL: 0.0055s | Pandas: 0.0009s | HTML: 0.0023s | TOTAL: 0.0088s | Rows: 6
+2025-12-05 13:22:45 | INFO | performance | Report: FeeChallanReport | SQL: 0.0046s | Pandas: 0.0008s | HTML: 0.0016s | TOTAL: 0.0071s | Rows: 6
+2025-12-05 13:22:46 | INFO | performance | Report: FeeChallanReport | SQL: 0.0050s | Pandas: 0.0008s | HTML: 0.0025s | TOTAL: 0.0084s | Rows: 6
+2025-12-05 13:22:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0036s | Pandas: 0.0007s | HTML: 0.0017s | TOTAL: 0.0061s | Rows: 6
+2025-12-05 13:22:48 | INFO | performance | Report: FeeChallanReport | SQL: 0.0027s | Pandas: 0.0004s | HTML: 0.0015s | TOTAL: 0.0046s | Rows: 6
+2025-12-05 13:22:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0027s | Pandas: 0.0004s | HTML: 0.0016s | TOTAL: 0.0048s | Rows: 6
+2025-12-05 13:22:50 | INFO | performance | Report: FeeChallanReport | SQL: 0.0028s | Pandas: 0.0004s | HTML: 0.0012s | TOTAL: 0.0043s | Rows: 6
+2025-12-05 13:22:50 | INFO | performance | Report: FeeChallanReport | SQL: 0.0041s | Pandas: 0.0008s | HTML: 0.0024s | TOTAL: 0.0073s | Rows: 6
+2025-12-05 13:22:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0048s | Pandas: 0.0004s | HTML: 0.0023s | TOTAL: 0.0075s | Rows: 6
+2025-12-05 13:22:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0041s | Pandas: 0.0007s | HTML: 0.0024s | TOTAL: 0.0073s | Rows: 6
+2025-12-05 13:22:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0051s | Pandas: 0.0007s | HTML: 0.0024s | TOTAL: 0.0082s | Rows: 6
+2025-12-05 13:22:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0039s | Pandas: 0.0007s | HTML: 0.0023s | TOTAL: 0.0069s | Rows: 6
+2025-12-05 13:47:40 | INFO | performance | Report: FeeChallanReport | SQL: 2.5278s | Pandas: 0.0001s | HTML: 0.0035s | TOTAL: 2.5315s | Rows: 0
+2025-12-05 13:47:53 | INFO | performance | Report: FeeChallanReport | SQL: 2.1651s | Pandas: 0.0001s | HTML: 0.0007s | TOTAL: 2.1660s | Rows: 0
+2025-12-05 13:49:34 | INFO | performance | Report: FeeChallanReport | SQL: 2.7109s | Pandas: 0.0000s | HTML: 0.0023s | TOTAL: 2.7133s | Rows: 0
+2025-12-05 13:49:48 | INFO | performance | Report: FeeChallanReport | SQL: 3.8394s | Pandas: 0.0011s | HTML: 0.0039s | TOTAL: 3.8445s | Rows: 6
+2025-12-05 14:22:36 | INFO | performance | Report: FeeChallanReport | SQL: 5.1764s | Pandas: 0.0008s | HTML: 0.0056s | TOTAL: 5.1828s | Rows: 10
+2025-12-05 14:33:03 | INFO | performance | Report: FeeChallanReport | SQL: 3.8924s | Pandas: 0.0011s | HTML: 0.0037s | TOTAL: 3.8974s | Rows: 6
+2025-12-05 14:33:10 | INFO | performance | Report: FeeChallanReport | SQL: 0.0062s | Pandas: 0.0008s | HTML: 0.0021s | TOTAL: 0.0092s | Rows: 6
+2025-12-05 14:33:11 | INFO | performance | Report: FeeChallanReport | SQL: 0.0072s | Pandas: 0.0009s | HTML: 0.0043s | TOTAL: 0.0125s | Rows: 6
+2025-12-05 14:34:51 | INFO | performance | Report: FeeChallanReport | SQL: 0.0072s | Pandas: 0.0012s | HTML: 0.0034s | TOTAL: 0.0119s | Rows: 6
+2025-12-05 14:36:36 | INFO | performance | Report: FeeChallanReport | SQL: 2.2447s | Pandas: 0.0001s | HTML: 0.0014s | TOTAL: 2.2464s | Rows: 0
+2025-12-05 14:36:45 | INFO | performance | Report: FeeChallanReport | SQL: 3.0782s | Pandas: 0.0011s | HTML: 0.0034s | TOTAL: 3.0829s | Rows: 4
+2025-12-05 14:37:03 | INFO | performance | Report: FeeChallanReport | SQL: 0.0081s | Pandas: 0.0011s | HTML: 0.0032s | TOTAL: 0.0125s | Rows: 4
+2025-12-05 14:37:04 | INFO | performance | Report: FeeChallanReport | SQL: 0.0058s | Pandas: 0.0020s | HTML: 0.0024s | TOTAL: 0.0104s | Rows: 4
+2025-12-09 15:12:18 | INFO | performance | Report: FeeChallanReport | SQL: 4.3625s | Pandas: 0.0004s | HTML: 0.0025s | TOTAL: 4.3654s | Rows: 7
+2025-12-09 15:13:00 | INFO | performance | Report: FeeChallanReport | SQL: 23.4822s | Pandas: 0.2828s | HTML: 1.2356s | TOTAL: 25.0272s | Rows: 80853
+2025-12-09 15:13:31 | INFO | performance | Excel generated (in memory) | Rows: 80853 | Cols: 19
+2025-12-09 15:13:34 | INFO | performance | Report: FeeChallanReport | SQL: 1.3819s | Pandas: 0.2081s | HTML: 0.9796s | TOTAL: 2.5874s | Rows: 80853
+2025-12-09 15:58:14 | INFO | performance | Report: FeeChallanReport | SQL: 4.5521s | Pandas: 0.0004s | HTML: 0.0022s | TOTAL: 4.5548s | Rows: 10
+2025-12-09 15:58:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0043s | Pandas: 0.0002s | HTML: 0.0008s | TOTAL: 0.0054s | Rows: 10
+2025-12-09 15:58:33 | INFO | performance | PDF generated | Rows: 10 | Time: 0.00s
+2025-12-09 15:58:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0019s | Pandas: 0.0003s | HTML: 0.0010s | TOTAL: 0.0033s | Rows: 10
+2025-12-09 15:58:33 | INFO | performance | PDF generated | Rows: 10 | Time: 0.00s
+2025-12-09 15:59:29 | INFO | performance | Report: FeeChallanReport | SQL: 19.8662s | Pandas: 0.0555s | HTML: 0.2157s | TOTAL: 20.1415s | Rows: 28162
+2025-12-09 15:59:34 | INFO | performance | PDF generated | Rows: 28162 | Time: 5.60s
+2025-12-09 15:59:35 | INFO | performance | Report: FeeChallanReport | SQL: 0.4089s | Pandas: 0.0550s | HTML: 0.2299s | TOTAL: 0.6991s | Rows: 28162
+2025-12-09 15:59:42 | INFO | performance | PDF generated | Rows: 28162 | Time: 6.11s
+2025-12-09 15:59:43 | INFO | performance | Report: FeeChallanReport | SQL: 1.2217s | Pandas: 0.1860s | HTML: 0.3914s | TOTAL: 1.8055s | Rows: 28162
+2025-12-09 15:59:44 | INFO | performance | Report: FeeChallanReport | SQL: 1.2785s | Pandas: 0.3574s | HTML: 0.4684s | TOTAL: 2.1091s | Rows: 28162
+2025-12-09 15:59:51 | INFO | performance | Report: FeeChallanReport | SQL: 2.6055s | Pandas: 0.8049s | HTML: 1.4052s | TOTAL: 4.8215s | Rows: 28162
+2025-12-09 16:00:02 | INFO | performance | Report: FeeChallanReport | SQL: 3.5128s | Pandas: 1.2353s | HTML: 1.8247s | TOTAL: 6.5807s | Rows: 28162
+2025-12-09 16:00:10 | INFO | performance | Report: FeeChallanReport | SQL: 4.0636s | Pandas: 1.2738s | HTML: 1.8566s | TOTAL: 7.1984s | Rows: 28162
+2025-12-09 16:00:17 | INFO | performance | Report: FeeChallanReport | SQL: 5.5348s | Pandas: 1.9021s | HTML: 2.9724s | TOTAL: 10.6236s | Rows: 28162
+2025-12-09 16:00:22 | INFO | performance | Report: FeeChallanReport | SQL: 7.7464s | Pandas: 2.0909s | HTML: 3.7027s | TOTAL: 13.5472s | Rows: 28162
+2025-12-09 16:00:22 | INFO | performance | Report: FeeChallanReport | SQL: 6.3679s | Pandas: 2.8829s | HTML: 2.7294s | TOTAL: 11.9880s | Rows: 28162
+2025-12-09 19:51:12 | INFO | performance | Report: FeeChallanReport | SQL: 5.0498s | Pandas: 0.0006s | HTML: 0.0047s | TOTAL: 5.0552s | Rows: 6
+2025-12-09 19:51:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0013s | HTML: 0.0035s | TOTAL: 0.0120s | Rows: 6
+2025-12-09 19:51:26 | INFO | performance | PDF generated | Rows: 6 | Time: 0.06s
+2025-12-09 19:51:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0089s | Pandas: 0.0011s | HTML: 0.0034s | TOTAL: 0.0135s | Rows: 6
+2025-12-09 19:51:26 | INFO | performance | PDF generated | Rows: 6 | Time: 0.03s
+2025-12-09 19:58:42 | INFO | performance | Report: FeeChallanReport | SQL: 4.1919s | Pandas: 0.0015s | HTML: 0.0081s | TOTAL: 4.2017s | Rows: 4
+2025-12-09 19:58:44 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0011s | HTML: 0.0034s | TOTAL: 0.0111s | Rows: 4
+2025-12-09 19:58:45 | INFO | performance | Report: FeeChallanReport | SQL: 0.0068s | Pandas: 0.0013s | HTML: 0.0036s | TOTAL: 0.0119s | Rows: 4
+2025-12-09 19:58:48 | INFO | performance | Report: FeeChallanReport | SQL: 0.0056s | Pandas: 0.0012s | HTML: 0.0035s | TOTAL: 0.0104s | Rows: 4
+2025-12-09 19:58:48 | WARNING | performance | Logo not found at: D:\projects\fee challan reporting server\app\static\images\logo.png
+2025-12-09 19:58:48 | INFO | performance | PDF generated | Rows: 4 | Time: 0.07s
+2025-12-09 19:58:48 | INFO | performance | Report: FeeChallanReport | SQL: 0.0067s | Pandas: 0.0012s | HTML: 0.0034s | TOTAL: 0.0114s | Rows: 4
+2025-12-09 19:58:48 | WARNING | performance | Logo not found at: D:\projects\fee challan reporting server\app\static\images\logo.png
+2025-12-09 19:58:48 | INFO | performance | PDF generated | Rows: 4 | Time: 0.07s
+2025-12-09 19:59:41 | INFO | performance | Report: FeeChallanReport | SQL: 5.8484s | Pandas: 0.0023s | HTML: 0.0053s | TOTAL: 5.8561s | Rows: 29
+2025-12-09 19:59:41 | INFO | performance | Report: FeeChallanReport | SQL: 0.0077s | Pandas: 0.0012s | HTML: 0.0039s | TOTAL: 0.0129s | Rows: 29
+2025-12-09 19:59:41 | WARNING | performance | Logo not found at: D:\projects\fee challan reporting server\app\static\images\logo.png
+2025-12-09 19:59:42 | INFO | performance | PDF generated | Rows: 29 | Time: 0.46s
+2025-12-09 19:59:42 | INFO | performance | Report: FeeChallanReport | SQL: 0.0074s | Pandas: 0.0011s | HTML: 0.0038s | TOTAL: 0.0123s | Rows: 29
+2025-12-09 19:59:42 | WARNING | performance | Logo not found at: D:\projects\fee challan reporting server\app\static\images\logo.png
+2025-12-09 19:59:42 | INFO | performance | PDF generated | Rows: 29 | Time: 0.43s
+2025-12-09 20:03:13 | INFO | performance | Report: FeeChallanReport | SQL: 4.0087s | Pandas: 0.0011s | HTML: 0.0078s | TOTAL: 4.0178s | Rows: 4
+2025-12-09 20:03:14 | INFO | performance | Report: FeeChallanReport | SQL: 0.0060s | Pandas: 0.0010s | HTML: 0.0033s | TOTAL: 0.0104s | Rows: 4
+2025-12-09 20:03:14 | INFO | performance | PDF generated | Rows: 4 | Time: 0.29s
+2025-12-09 20:03:15 | INFO | performance | Report: FeeChallanReport | SQL: 0.0061s | Pandas: 0.0008s | HTML: 0.0021s | TOTAL: 0.0091s | Rows: 4
+2025-12-09 20:03:16 | INFO | performance | PDF generated | Rows: 4 | Time: 0.14s
+2025-12-09 20:03:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0010s | HTML: 0.0034s | TOTAL: 0.0115s | Rows: 4
+2025-12-09 20:03:16 | INFO | performance | PDF generated | Rows: 4 | Time: 0.14s
+2025-12-09 20:05:56 | INFO | performance | Report: FeeChallanReport | SQL: 24.1439s | Pandas: 0.0005s | HTML: 0.0019s | TOTAL: 24.1464s | Rows: 50
+2025-12-09 20:06:22 | INFO | performance | Report: FeeChallanReport | SQL: 2.2224s | Pandas: 0.2074s | HTML: 0.7971s | TOTAL: 3.2446s | Rows: 80853
+2025-12-09 20:11:54 | INFO | performance | Report: FeeChallanReport | SQL: 12.5647s | Pandas: 0.5773s | HTML: 1.7437s | TOTAL: 14.9169s | Rows: 80853
+2025-12-09 20:11:59 | INFO | performance | CSV generated (in memory) | Rows: 80853 | Columns: 19
+2025-12-09 20:13:46 | INFO | performance | Report: FeeChallanReport | SQL: 3.7051s | Pandas: 0.5913s | HTML: 1.9690s | TOTAL: 6.2964s | Rows: 80853
+2025-12-09 20:27:29 | INFO | performance | Report: FeeChallanReport | SQL: 14.7362s | Pandas: 0.0013s | HTML: 0.0094s | TOTAL: 14.7470s | Rows: 50
+2025-12-09 20:27:42 | INFO | performance | Report: FeeChallanReport | SQL: 18.6295s | Pandas: 0.0007s | HTML: 0.0044s | TOTAL: 18.6346s | Rows: 390
+2025-12-09 20:27:45 | INFO | performance | PDF generated | Rows: 390 | Time: 2.05s
+2025-12-09 20:27:45 | INFO | performance | Report: FeeChallanReport | SQL: 0.0080s | Pandas: 0.0008s | HTML: 0.0048s | TOTAL: 0.0136s | Rows: 390
+2025-12-09 20:27:47 | INFO | performance | PDF generated | Rows: 390 | Time: 1.91s
+2025-12-09 20:27:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0114s | Pandas: 0.0011s | HTML: 0.0169s | TOTAL: 0.0296s | Rows: 390
+2025-12-09 20:27:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0179s | Pandas: 0.0111s | HTML: 0.0089s | TOTAL: 0.0380s | Rows: 390
+2025-12-09 20:27:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0784s | Pandas: 0.0458s | HTML: 0.0294s | TOTAL: 0.1538s | Rows: 390
+2025-12-09 20:27:57 | INFO | performance | PDF generated | Rows: 390 | Time: 10.46s
+2025-12-09 20:27:57 | INFO | performance | PDF generated | Rows: 390 | Time: 10.51s
+2025-12-09 20:27:57 | INFO | performance | PDF generated | Rows: 390 | Time: 10.38s
+2025-12-09 20:29:53 | INFO | performance | Report: FeeChallanReport | SQL: 4.4263s | Pandas: 0.0005s | HTML: 0.0028s | TOTAL: 4.4296s | Rows: 6
+2025-12-09 20:29:54 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0012s | HTML: 0.0034s | TOTAL: 0.0111s | Rows: 6
+2025-12-09 20:29:54 | INFO | performance | PDF Generated (Fast Mode) | Rows: 6 | Time: 0.13s
+2025-12-09 20:29:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0075s | Pandas: 0.0010s | HTML: 0.0043s | TOTAL: 0.0129s | Rows: 6
+2025-12-09 20:29:56 | INFO | performance | PDF Generated (Fast Mode) | Rows: 6 | Time: 0.11s
+2025-12-09 20:29:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0049s | Pandas: 0.0010s | HTML: 0.0055s | TOTAL: 0.0116s | Rows: 6
+2025-12-09 20:29:56 | INFO | performance | PDF Generated (Fast Mode) | Rows: 6 | Time: 0.11s
+2025-12-09 20:36:07 | INFO | performance | Report: FeeChallanReport | SQL: 4.1875s | Pandas: 0.0008s | HTML: 0.0030s | TOTAL: 4.1913s | Rows: 6
+2025-12-09 20:36:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0024s | Pandas: 0.0003s | HTML: 0.0012s | TOTAL: 0.0039s | Rows: 6
+2025-12-09 20:36:56 | INFO | performance | PDF Generated (Optimized) | Rows: 6 | Time: 0.06s
+2025-12-09 20:36:58 | INFO | performance | Report: FeeChallanReport | SQL: 0.0027s | Pandas: 0.0003s | HTML: 0.0012s | TOTAL: 0.0043s | Rows: 6
+2025-12-09 20:36:58 | INFO | performance | PDF Generated (Optimized) | Rows: 6 | Time: 0.04s
+2025-12-09 20:36:58 | INFO | performance | Report: FeeChallanReport | SQL: 0.0037s | Pandas: 0.0010s | HTML: 0.0021s | TOTAL: 0.0069s | Rows: 6
+2025-12-09 20:36:58 | INFO | performance | PDF Generated (Optimized) | Rows: 6 | Time: 0.04s
+2025-12-09 20:38:32 | INFO | performance | Report: FeeChallanReport | SQL: 4.5855s | Pandas: 0.0020s | HTML: 0.0114s | TOTAL: 4.5990s | Rows: 6
+2025-12-09 20:38:38 | INFO | performance | Report: FeeChallanReport | SQL: 0.0084s | Pandas: 0.0018s | HTML: 0.0057s | TOTAL: 0.0161s | Rows: 6
+2025-12-09 20:38:38 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.03s | Path: C:\Users\DELL\AppData\Local\Temp\tmpuy5_15_v.pdf
+2025-12-09 20:38:40 | INFO | performance | Report: FeeChallanReport | SQL: 0.0064s | Pandas: 0.0011s | HTML: 0.0037s | TOTAL: 0.0113s | Rows: 6
+2025-12-09 20:38:40 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.04s | Path: C:\Users\DELL\AppData\Local\Temp\tmpi1nbmdxz.pdf
+2025-12-09 20:39:35 | INFO | performance | Report: FeeChallanReport | SQL: 13.3508s | Pandas: 0.0008s | HTML: 0.0047s | TOTAL: 13.3564s | Rows: 390
+2025-12-09 20:39:35 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 0.49s | Path: C:\Users\DELL\AppData\Local\Temp\tmp6cuh4gm0.pdf
+2025-12-09 20:39:38 | INFO | performance | Report: FeeChallanReport | SQL: 0.0343s | Pandas: 0.0049s | HTML: 0.0209s | TOTAL: 0.0604s | Rows: 390
+2025-12-09 20:39:39 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 1.71s | Path: C:\Users\DELL\AppData\Local\Temp\tmps4n3k8gj.pdf
+2025-12-09 20:39:40 | INFO | performance | Report: FeeChallanReport | SQL: 0.0549s | Pandas: 0.0056s | HTML: 0.0150s | TOTAL: 0.0756s | Rows: 390
+2025-12-09 20:39:40 | INFO | performance | Report: FeeChallanReport | SQL: 0.0658s | Pandas: 0.0142s | HTML: 0.0166s | TOTAL: 0.0968s | Rows: 390
+2025-12-09 20:39:40 | INFO | performance | Report: FeeChallanReport | SQL: 0.0368s | Pandas: 0.0023s | HTML: 0.0437s | TOTAL: 0.0829s | Rows: 390
+2025-12-09 20:39:44 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 4.28s | Path: C:\Users\DELL\AppData\Local\Temp\tmpqgzyi124.pdf
+2025-12-09 20:39:44 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 4.34s | Path: C:\Users\DELL\AppData\Local\Temp\tmp3bv32uy2.pdf
+2025-12-09 20:39:44 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 4.35s | Path: C:\Users\DELL\AppData\Local\Temp\tmpo3thc0h4.pdf
+2025-12-09 20:46:11 | INFO | performance | Report: FeeChallanReport | SQL: 17.5656s | Pandas: 0.0695s | HTML: 0.2960s | TOTAL: 17.9369s | Rows: 28162
+2025-12-09 20:47:20 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 28162 | Time: 69.09s | Path: C:\Users\DELL\AppData\Local\Temp\tmpu6_yyv6p.pdf
+2025-12-09 20:47:23 | INFO | performance | Report: FeeChallanReport | SQL: 0.5251s | Pandas: 0.0795s | HTML: 0.3182s | TOTAL: 0.9284s | Rows: 28162
+2025-12-09 20:47:37 | INFO | performance | Report: FeeChallanReport | SQL: 1.4930s | Pandas: 0.4883s | HTML: 0.5927s | TOTAL: 2.5806s | Rows: 28162
+2025-12-09 20:48:31 | INFO | performance | Report: FeeChallanReport | SQL: 4.9070s | Pandas: 1.1031s | HTML: 2.5541s | TOTAL: 8.6506s | Rows: 28162
+2025-12-09 20:50:14 | INFO | performance | Report: FeeChallanReport | SQL: 4.4040s | Pandas: 0.0008s | HTML: 0.0051s | TOTAL: 4.4099s | Rows: 6
+2025-12-09 20:50:15 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0011s | HTML: 0.0034s | TOTAL: 0.0110s | Rows: 6
+2025-12-09 20:50:15 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.03s | Path: C:\Users\DELL\AppData\Local\Temp\tmpneo8x9j5.pdf
+2025-12-09 20:50:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0061s | Pandas: 0.0019s | HTML: 0.0046s | TOTAL: 0.0127s | Rows: 6
+2025-12-09 20:50:17 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.04s | Path: C:\Users\DELL\AppData\Local\Temp\tmpry8jwxgs.pdf
+2025-12-09 20:51:06 | INFO | performance | Report: FeeChallanReport | SQL: 16.3808s | Pandas: 0.0740s | HTML: 0.5310s | TOTAL: 16.9909s | Rows: 15875
+2025-12-09 20:52:02 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 15875 | Time: 54.88s | Path: C:\Users\DELL\AppData\Local\Temp\tmphsunevsi.pdf
+2025-12-09 20:52:03 | INFO | performance | Report: FeeChallanReport | SQL: 0.7069s | Pandas: 0.0742s | HTML: 0.4985s | TOTAL: 1.2868s | Rows: 15875
+2025-12-09 20:52:54 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 15875 | Time: 50.44s | Path: C:\Users\DELL\AppData\Local\Temp\tmpn_m6duwz.pdf
+2025-12-09 20:52:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.8023s | Pandas: 0.3366s | HTML: 0.7999s | TOTAL: 1.9450s | Rows: 15875
+2025-12-09 20:52:56 | INFO | performance | Report: FeeChallanReport | SQL: 1.3118s | Pandas: 0.4057s | HTML: 0.3975s | TOTAL: 2.1219s | Rows: 15875
+2025-12-09 20:53:05 | INFO | performance | Report: FeeChallanReport | SQL: 1.5854s | Pandas: 0.4292s | HTML: 0.4551s | TOTAL: 2.4724s | Rows: 15875
+2025-12-09 20:53:07 | INFO | performance | Report: FeeChallanReport | SQL: 1.4570s | Pandas: 0.0018s | HTML: 0.1232s | TOTAL: 1.5822s | Rows: 50
+2025-12-09 20:53:28 | INFO | performance | Report: FeeChallanReport | SQL: 1.7294s | Pandas: 0.7982s | HTML: 0.7224s | TOTAL: 3.2527s | Rows: 15875
+2025-12-09 20:53:49 | INFO | performance | Report: FeeChallanReport | SQL: 5.0389s | Pandas: 1.5734s | HTML: 1.0730s | TOTAL: 7.6881s | Rows: 15875
+2025-12-09 20:53:56 | INFO | performance | Report: FeeChallanReport | SQL: 2.7112s | Pandas: 1.3216s | HTML: 0.6879s | TOTAL: 4.7246s | Rows: 15875
+2025-12-09 20:54:02 | INFO | performance | Report: FeeChallanReport | SQL: 2.9938s | Pandas: 1.0988s | HTML: 1.0974s | TOTAL: 5.1927s | Rows: 15875
+2025-12-09 20:54:08 | INFO | performance | Report: FeeChallanReport | SQL: 4.1279s | Pandas: 1.4969s | HTML: 2.2122s | TOTAL: 7.8401s | Rows: 15875
+2025-12-09 20:54:12 | INFO | performance | Report: FeeChallanReport | SQL: 6.7765s | Pandas: 2.6222s | HTML: 2.0613s | TOTAL: 11.4628s | Rows: 15875
+2025-12-09 20:57:14 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 15875 | Time: 257.01s | Path: C:\Users\DELL\AppData\Local\Temp\tmp8uq169qe.pdf
+2025-12-09 20:57:24 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 15875 | Time: 267.55s | Path: C:\Users\DELL\AppData\Local\Temp\tmppgp82_rm.pdf
+2025-12-09 20:59:45 | INFO | performance | Report: FeeChallanReport | SQL: 4.3597s | Pandas: 0.0008s | HTML: 0.0102s | TOTAL: 4.3709s | Rows: 4
+2025-12-09 20:59:46 | INFO | performance | Report: FeeChallanReport | SQL: 0.0066s | Pandas: 0.0018s | HTML: 0.0058s | TOTAL: 0.0143s | Rows: 4
+2025-12-09 20:59:46 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 4 | Time: 0.16s | Path: C:\Users\DELL\AppData\Local\Temp\tmp2om640fg.pdf
+2025-12-09 20:59:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0021s | HTML: 0.0054s | TOTAL: 0.0168s | Rows: 4
+2025-12-09 20:59:47 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 4 | Time: 0.17s | Path: C:\Users\DELL\AppData\Local\Temp\tmp_vm75xn8.pdf
+2025-12-09 20:59:47 | INFO | performance | Report: FeeChallanReport | SQL: 0.0083s | Pandas: 0.0011s | HTML: 0.0057s | TOTAL: 0.0152s | Rows: 4
+2025-12-09 20:59:47 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 4 | Time: 0.11s | Path: C:\Users\DELL\AppData\Local\Temp\tmp5dnknyi_.pdf
+2025-12-09 21:00:54 | INFO | performance | Report: FeeChallanReport | SQL: 4.1652s | Pandas: 0.0012s | HTML: 0.0078s | TOTAL: 4.1743s | Rows: 4
+2025-12-09 21:00:54 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 4 | Time: 0.12s | Path: C:\Users\DELL\AppData\Local\Temp\tmp47w_7tnw.pdf
+2025-12-09 21:00:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0063s | Pandas: 0.0013s | HTML: 0.0026s | TOTAL: 0.0103s | Rows: 4
+2025-12-09 21:00:56 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 4 | Time: 0.09s | Path: C:\Users\DELL\AppData\Local\Temp\tmpkoahxkca.pdf
+2025-12-09 21:00:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0077s | Pandas: 0.0015s | HTML: 0.0040s | TOTAL: 0.0132s | Rows: 4
+2025-12-09 21:00:56 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 4 | Time: 0.10s | Path: C:\Users\DELL\AppData\Local\Temp\tmp28vmswv1.pdf
+2025-12-09 21:06:31 | INFO | performance | Report: FeeChallanReport | SQL: 4.6511s | Pandas: 0.0009s | HTML: 0.0101s | TOTAL: 4.6622s | Rows: 6
+2025-12-09 21:06:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0008s | HTML: 0.0032s | TOTAL: 0.0106s | Rows: 6
+2025-12-09 21:06:32 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.17s | Path: C:\Users\DELL\AppData\Local\Temp\tmpbhit5oqh.pdf
+2025-12-09 21:06:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0089s | Pandas: 0.0011s | HTML: 0.0038s | TOTAL: 0.0139s | Rows: 6
+2025-12-09 21:06:34 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmpx0j1an3z.pdf
+2025-12-09 21:06:34 | INFO | performance | Report: FeeChallanReport | SQL: 0.0098s | Pandas: 0.0013s | HTML: 0.0068s | TOTAL: 0.0180s | Rows: 6
+2025-12-09 21:06:34 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.12s | Path: C:\Users\DELL\AppData\Local\Temp\tmp7rez8ygy.pdf
+2025-12-09 21:07:12 | INFO | performance | Report: FeeChallanReport | SQL: 13.8005s | Pandas: 0.0031s | HTML: 0.0184s | TOTAL: 13.8222s | Rows: 390
+2025-12-09 21:07:13 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 1.52s | Path: C:\Users\DELL\AppData\Local\Temp\tmpslrefv45.pdf
+2025-12-09 21:07:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.0225s | Pandas: 0.0021s | HTML: 0.0199s | TOTAL: 0.0446s | Rows: 390
+2025-12-09 21:07:18 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 1.63s | Path: C:\Users\DELL\AppData\Local\Temp\tmplk0mbuha.pdf
+2025-12-09 21:07:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0276s | Pandas: 0.0215s | HTML: 0.0194s | TOTAL: 0.0686s | Rows: 390
+2025-12-09 21:07:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0809s | Pandas: 0.0032s | HTML: 0.0204s | TOTAL: 0.1049s | Rows: 390
+2025-12-09 21:07:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.1038s | Pandas: 0.0154s | HTML: 0.0315s | TOTAL: 0.1509s | Rows: 390
+2025-12-09 21:07:23 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 5.02s | Path: C:\Users\DELL\AppData\Local\Temp\tmpu4e0slsl.pdf
+2025-12-09 21:07:23 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 5.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmpvfqu4qot.pdf
+2025-12-09 21:07:23 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 390 | Time: 5.18s | Path: C:\Users\DELL\AppData\Local\Temp\tmpe_od7a16.pdf
+2025-12-09 21:11:23 | INFO | performance | Report: FeeChallanReport | SQL: 4.8067s | Pandas: 0.0027s | HTML: 0.0128s | TOTAL: 4.8223s | Rows: 6
+2025-12-09 21:11:24 | INFO | performance | Report: FeeChallanReport | SQL: 0.0073s | Pandas: 0.0012s | HTML: 0.0036s | TOTAL: 0.0122s | Rows: 6
+2025-12-09 21:11:24 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.15s | Path: C:\Users\DELL\AppData\Local\Temp\tmpjd3l1o7z.pdf
+2025-12-09 21:11:25 | INFO | performance | Report: FeeChallanReport | SQL: 0.0069s | Pandas: 0.0010s | HTML: 0.0046s | TOTAL: 0.0126s | Rows: 6
+2025-12-09 21:11:26 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmpj40o05pd.pdf
+2025-12-09 21:11:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0096s | Pandas: 0.0020s | HTML: 0.0045s | TOTAL: 0.0161s | Rows: 6
+2025-12-09 21:11:26 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 6 | Time: 0.11s | Path: C:\Users\DELL\AppData\Local\Temp\tmpvanoc34i.pdf
+2025-12-09 21:11:49 | INFO | performance | Report: FeeChallanReport | SQL: 12.4504s | Pandas: 0.0009s | HTML: 0.0059s | TOTAL: 12.4573s | Rows: 285
+2025-12-09 21:11:49 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 285 | Time: 0.37s | Path: C:\Users\DELL\AppData\Local\Temp\tmpgd90chxt.pdf
+2025-12-09 21:11:49 | INFO | performance | Report: FeeChallanReport | SQL: 0.0065s | Pandas: 0.0006s | HTML: 0.0036s | TOTAL: 0.0107s | Rows: 285
+2025-12-09 21:11:50 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 285 | Time: 0.34s | Path: C:\Users\DELL\AppData\Local\Temp\tmp4rlo4lut.pdf
+2025-12-09 21:11:50 | INFO | performance | Report: FeeChallanReport | SQL: 0.0080s | Pandas: 0.0015s | HTML: 0.0046s | TOTAL: 0.0142s | Rows: 285
+2025-12-09 21:11:50 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0015s | HTML: 0.0044s | TOTAL: 0.0151s | Rows: 285
+2025-12-09 21:11:50 | INFO | performance | Report: FeeChallanReport | SQL: 0.0274s | Pandas: 0.0009s | HTML: 0.0052s | TOTAL: 0.0336s | Rows: 285
+2025-12-09 21:11:51 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 285 | Time: 1.18s | Path: C:\Users\DELL\AppData\Local\Temp\tmphz1xezsx.pdf
+2025-12-09 21:11:51 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 285 | Time: 1.20s | Path: C:\Users\DELL\AppData\Local\Temp\tmpmr2opbk7.pdf
+2025-12-09 21:11:51 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 285 | Time: 1.20s | Path: C:\Users\DELL\AppData\Local\Temp\tmpjtl8vafn.pdf
+2025-12-10 00:19:59 | INFO | performance | Report: FeeChallanReport | SQL: 17.5969s | Pandas: 0.0005s | HTML: 0.0028s | TOTAL: 17.6003s | Rows: 50
+2025-12-10 00:20:11 | INFO | performance | Report: FeeChallanReport | SQL: 0.1916s | Pandas: 0.0264s | HTML: 0.1210s | TOTAL: 0.3412s | Rows: 17686
+2025-12-10 00:20:26 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 14.80s | Path: C:\Users\DELL\AppData\Local\Temp\tmpr_52ugkh.pdf
+2025-12-10 00:20:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.2169s | Pandas: 0.0314s | HTML: 0.1253s | TOTAL: 0.3760s | Rows: 17686
+2025-12-10 00:20:51 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 24.59s | Path: C:\Users\DELL\AppData\Local\Temp\tmprirc4btl.pdf
+2025-12-10 00:20:52 | INFO | performance | Report: FeeChallanReport | SQL: 0.5792s | Pandas: 0.1018s | HTML: 0.4603s | TOTAL: 1.1452s | Rows: 17686
+2025-12-10 00:20:52 | INFO | performance | Report: FeeChallanReport | SQL: 0.6100s | Pandas: 0.1288s | HTML: 0.4347s | TOTAL: 1.1779s | Rows: 17686
+2025-12-10 00:21:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.8009s | Pandas: 0.6037s | HTML: 0.5192s | TOTAL: 1.9265s | Rows: 17686
+2025-12-10 00:21:32 | INFO | performance | Report: FeeChallanReport | SQL: 0.8434s | Pandas: 0.2778s | HTML: 0.4390s | TOTAL: 1.5642s | Rows: 17686
+2025-12-10 00:21:43 | INFO | performance | Report: FeeChallanReport | SQL: 1.7723s | Pandas: 0.7020s | HTML: 0.9644s | TOTAL: 3.4423s | Rows: 17686
+2025-12-10 00:21:49 | INFO | performance | Report: FeeChallanReport | SQL: 2.1918s | Pandas: 0.6140s | HTML: 0.5766s | TOTAL: 3.3860s | Rows: 17686
+2025-12-10 00:21:53 | INFO | performance | Report: FeeChallanReport | SQL: 2.7444s | Pandas: 0.8553s | HTML: 0.9021s | TOTAL: 4.5050s | Rows: 17686
+2025-12-10 00:21:58 | INFO | performance | Report: FeeChallanReport | SQL: 2.0272s | Pandas: 1.6064s | HTML: 1.6301s | TOTAL: 5.2663s | Rows: 17686
+2025-12-10 00:21:59 | INFO | performance | Report: FeeChallanReport | SQL: 4.0672s | Pandas: 2.6345s | HTML: 1.0865s | TOTAL: 7.7919s | Rows: 17686
+2025-12-10 00:22:01 | INFO | performance | Report: FeeChallanReport | SQL: 3.4088s | Pandas: 2.4661s | HTML: 1.3583s | TOTAL: 7.2365s | Rows: 17686
+2025-12-10 00:23:59 | INFO | performance | Report: FeeChallanReport | SQL: 17.7454s | Pandas: 0.0516s | HTML: 0.1989s | TOTAL: 18.0001s | Rows: 17686
+2025-12-10 00:24:15 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 15.40s | Path: C:\Users\DELL\AppData\Local\Temp\tmpjijtfl8j.pdf
+2025-12-10 00:24:17 | INFO | performance | Report: FeeChallanReport | SQL: 0.1909s | Pandas: 0.0273s | HTML: 0.1201s | TOTAL: 0.3412s | Rows: 17686
+2025-12-10 00:24:32 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 14.69s | Path: C:\Users\DELL\AppData\Local\Temp\tmp45xx0p94.pdf
+2025-12-10 00:24:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.3961s | Pandas: 0.0465s | HTML: 0.1812s | TOTAL: 0.6261s | Rows: 17686
+2025-12-10 00:24:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.4177s | Pandas: 0.1303s | HTML: 0.1939s | TOTAL: 0.7442s | Rows: 17686
+2025-12-10 00:24:48 | INFO | performance | Report: FeeChallanReport | SQL: 1.3049s | Pandas: 0.0577s | HTML: 0.4160s | TOTAL: 1.7809s | Rows: 17686
+2025-12-10 00:25:07 | INFO | performance | Report: FeeChallanReport | SQL: 0.8248s | Pandas: 0.1912s | HTML: 0.2451s | TOTAL: 1.2634s | Rows: 17686
+2025-12-10 00:25:16 | INFO | performance | Report: FeeChallanReport | SQL: 0.9880s | Pandas: 0.3391s | HTML: 0.3366s | TOTAL: 1.6660s | Rows: 17686
+2025-12-10 00:25:22 | INFO | performance | Report: FeeChallanReport | SQL: 1.7079s | Pandas: 0.7166s | HTML: 0.3889s | TOTAL: 2.8164s | Rows: 17686
+2025-12-10 00:25:25 | INFO | performance | Report: FeeChallanReport | SQL: 1.6246s | Pandas: 0.3549s | HTML: 0.6084s | TOTAL: 2.5913s | Rows: 17686
+2025-12-10 00:25:31 | INFO | performance | Report: FeeChallanReport | SQL: 3.2873s | Pandas: 1.8337s | HTML: 1.3752s | TOTAL: 6.5924s | Rows: 17686
+2025-12-10 00:25:33 | INFO | performance | Report: FeeChallanReport | SQL: 3.4948s | Pandas: 1.6609s | HTML: 1.4026s | TOTAL: 6.5627s | Rows: 17686
+2025-12-10 00:25:37 | INFO | performance | Report: FeeChallanReport | SQL: 5.1688s | Pandas: 2.8884s | HTML: 2.8622s | TOTAL: 10.9227s | Rows: 17686
+2025-12-10 00:27:52 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 198.34s | Path: C:\Users\DELL\AppData\Local\Temp\tmptlbtwaap.pdf
+2025-12-10 00:27:52 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 198.80s | Path: C:\Users\DELL\AppData\Local\Temp\tmp5kkqxncn.pdf
+2025-12-10 00:28:24 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 215.16s | Path: C:\Users\DELL\AppData\Local\Temp\tmp20r8mb4i.pdf
+2025-12-10 00:28:48 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 220.48s | Path: C:\Users\DELL\AppData\Local\Temp\tmpu7l25k2y.pdf
+2025-12-10 00:28:59 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 221.52s | Path: C:\Users\DELL\AppData\Local\Temp\tmp_hzwr6vd.pdf
+2025-12-10 00:29:01 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 212.07s | Path: C:\Users\DELL\AppData\Local\Temp\tmpfdzxu7l5.pdf
+2025-12-10 00:29:02 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 206.09s | Path: C:\Users\DELL\AppData\Local\Temp\tmp1m7_2c2y.pdf
+2025-12-10 00:29:02 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 218.06s | Path: C:\Users\DELL\AppData\Local\Temp\tmpkb_oojsn.pdf
+2025-12-10 00:29:03 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 207.96s | Path: C:\Users\DELL\AppData\Local\Temp\tmptag26mx3.pdf
+2025-12-10 00:29:04 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 17686 | Time: 201.44s | Path: C:\Users\DELL\AppData\Local\Temp\tmp07amoqua.pdf
+2025-12-10 00:29:14 | INFO | performance | Report: FeeChallanReport | SQL: 210.6477s | Pandas: 0.1405s | HTML: 0.8732s | TOTAL: 211.6747s | Rows: 53742
+2025-12-10 00:30:27 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 53742 | Time: 72.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmpz68zbg2w.pdf
+2025-12-10 00:30:29 | INFO | performance | Report: FeeChallanReport | SQL: 1.1906s | Pandas: 0.1611s | HTML: 0.8166s | TOTAL: 2.1841s | Rows: 53742
+2025-12-10 00:31:32 | INFO | performance | Report: FeeChallanReport | SQL: 2.5562s | Pandas: 0.4491s | HTML: 1.5470s | TOTAL: 4.5777s | Rows: 53742
+2025-12-10 00:33:03 | INFO | performance | Report: FeeChallanReport | SQL: 3.2242s | Pandas: 0.5588s | HTML: 1.8006s | TOTAL: 5.6103s | Rows: 53742
+2025-12-10 00:33:24 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 53742 | Time: 174.25s | Path: C:\Users\DELL\AppData\Local\Temp\tmp9h00dqmg.pdf
+2025-12-10 00:34:52 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 53742 | Time: 197.76s | Path: C:\Users\DELL\AppData\Local\Temp\tmp7b8ufqks.pdf
+2025-12-10 00:34:59 | INFO | performance | Report: FeeChallanReport | SQL: 0.9498s | Pandas: 0.1259s | HTML: 0.5105s | TOTAL: 1.5989s | Rows: 53742
+2025-12-10 00:35:49 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 53742 | Time: 163.06s | Path: C:\Users\DELL\AppData\Local\Temp\tmpruusvwmn.pdf
+2025-12-10 00:36:52 | INFO | performance | Report: FeeChallanReport | SQL: 24.5655s | Pandas: 0.0966s | HTML: 0.3922s | TOTAL: 25.0625s | Rows: 53742
+2025-12-10 00:37:35 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 53742 | Time: 42.88s | Path: C:\Users\DELL\AppData\Local\Temp\tmpdih4l56q.pdf
+2025-12-10 00:37:39 | INFO | performance | Report: FeeChallanReport | SQL: 0.6033s | Pandas: 0.1034s | HTML: 0.3942s | TOTAL: 1.1096s | Rows: 53742
+2025-12-10 00:38:23 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 53742 | Time: 42.95s | Path: C:\Users\DELL\AppData\Local\Temp\tmpl5zbwe3v.pdf
+2025-12-10 00:38:25 | INFO | performance | Report: FeeChallanReport | SQL: 1.1482s | Pandas: 0.2628s | HTML: 0.6676s | TOTAL: 2.0869s | Rows: 53742
+2025-12-10 00:38:25 | INFO | performance | Report: FeeChallanReport | SQL: 1.2503s | Pandas: 0.2371s | HTML: 0.7014s | TOTAL: 2.1986s | Rows: 53742
+2025-12-10 00:38:58 | INFO | performance | Report: FeeChallanReport | SQL: 2.8298s | Pandas: 1.1927s | HTML: 1.1554s | TOTAL: 5.1864s | Rows: 53742
+2025-12-10 00:39:31 | INFO | performance | Report: FeeChallanReport | SQL: 4.7250s | Pandas: 1.8553s | HTML: 1.9972s | TOTAL: 8.6119s | Rows: 53742
+2025-12-10 00:40:04 | INFO | performance | Report: FeeChallanReport | SQL: 5.5614s | Pandas: 2.4644s | HTML: 2.3849s | TOTAL: 10.4955s | Rows: 53742
+2025-12-10 00:40:36 | INFO | performance | Report: FeeChallanReport | SQL: 6.7430s | Pandas: 3.7936s | HTML: 2.0546s | TOTAL: 12.6270s | Rows: 53742
+2025-12-10 00:40:37 | INFO | performance | Report: FeeChallanReport | SQL: 4.8977s | Pandas: 1.6747s | HTML: 2.5768s | TOTAL: 9.1618s | Rows: 53742
+2025-12-10 00:41:11 | INFO | performance | Report: FeeChallanReport | SQL: 6.9893s | Pandas: 2.0944s | HTML: 3.2909s | TOTAL: 12.4590s | Rows: 53742
+2025-12-10 00:41:40 | INFO | performance | Report: FeeChallanReport | SQL: 6.4882s | Pandas: 2.9664s | HTML: 2.4140s | TOTAL: 11.8904s | Rows: 53742
+2025-12-10 00:42:14 | INFO | performance | Report: FeeChallanReport | SQL: 5.7544s | Pandas: 5.3391s | HTML: 4.5392s | TOTAL: 15.6420s | Rows: 53742
+2025-12-10 00:42:52 | INFO | performance | Report: FeeChallanReport | SQL: 14.7933s | Pandas: 5.5920s | HTML: 3.1880s | TOTAL: 23.5958s | Rows: 53742
+2025-12-10 00:43:18 | INFO | performance | Report: FeeChallanReport | SQL: 11.4836s | Pandas: 3.4578s | HTML: 4.7999s | TOTAL: 20.0434s | Rows: 53742
+2025-12-10 00:43:56 | INFO | performance | Report: FeeChallanReport | SQL: 13.2049s | Pandas: 5.0888s | HTML: 8.9855s | TOTAL: 27.6672s | Rows: 53742
+2025-12-10 00:44:11 | INFO | performance | Report: FeeChallanReport | SQL: 19.1446s | Pandas: 5.0295s | HTML: 9.6540s | TOTAL: 33.8408s | Rows: 53742
+2025-12-10 00:44:39 | INFO | performance | Report: FeeChallanReport | SQL: 18.6597s | Pandas: 4.1565s | HTML: 7.9209s | TOTAL: 30.9765s | Rows: 53742
+2025-12-10 00:45:02 | INFO | performance | Report: FeeChallanReport | SQL: 14.2814s | Pandas: 6.1860s | HTML: 4.9410s | TOTAL: 25.4207s | Rows: 53742
+2025-12-10 00:45:29 | INFO | performance | Report: FeeChallanReport | SQL: 9.8271s | Pandas: 6.1705s | HTML: 6.2824s | TOTAL: 22.3033s | Rows: 53742
+2025-12-10 00:46:19 | INFO | performance | Report: FeeChallanReport | SQL: 23.9422s | Pandas: 11.0575s | HTML: 6.7552s | TOTAL: 41.7655s | Rows: 53742
+2025-12-10 00:46:44 | INFO | performance | Report: FeeChallanReport | SQL: 18.1464s | Pandas: 11.2435s | HTML: 8.1775s | TOTAL: 37.5775s | Rows: 53742
+2025-12-10 00:47:20 | INFO | performance | Report: FeeChallanReport | SQL: 25.8708s | Pandas: 7.5107s | HTML: 8.6703s | TOTAL: 42.0622s | Rows: 53742
+2025-12-10 00:47:23 | INFO | performance | Report: FeeChallanReport | SQL: 20.7740s | Pandas: 7.1348s | HTML: 5.4021s | TOTAL: 33.5193s | Rows: 53742
+2025-12-10 00:47:56 | INFO | performance | Report: FeeChallanReport | SQL: 23.8202s | Pandas: 5.9186s | HTML: 7.0147s | TOTAL: 36.8362s | Rows: 53742
+2025-12-10 00:48:34 | INFO | performance | Report: FeeChallanReport | SQL: 22.4631s | Pandas: 12.4912s | HTML: 8.0444s | TOTAL: 43.1339s | Rows: 53742
+2025-12-10 00:49:04 | INFO | performance | Report: FeeChallanReport | SQL: 17.5069s | Pandas: 9.8085s | HTML: 13.9830s | TOTAL: 41.7574s | Rows: 53742
+2025-12-10 00:49:27 | INFO | performance | Report: FeeChallanReport | SQL: 20.0814s | Pandas: 6.3447s | HTML: 8.9563s | TOTAL: 35.7336s | Rows: 53742
+2025-12-10 00:49:47 | INFO | performance | Report: FeeChallanReport | SQL: 22.3943s | Pandas: 11.6041s | HTML: 9.3103s | TOTAL: 43.3174s | Rows: 53742
+2025-12-10 00:50:12 | INFO | performance | Report: FeeChallanReport | SQL: 22.5428s | Pandas: 6.3966s | HTML: 9.0227s | TOTAL: 39.3889s | Rows: 53742
+2025-12-10 00:50:36 | INFO | performance | Report: FeeChallanReport | SQL: 12.6730s | Pandas: 6.3147s | HTML: 9.7671s | TOTAL: 28.7632s | Rows: 53742
+2025-12-10 00:50:38 | INFO | performance | Report: FeeChallanReport | SQL: 23.7667s | Pandas: 5.3645s | HTML: 5.2195s | TOTAL: 35.8478s | Rows: 53742
+2025-12-10 00:51:23 | INFO | performance | Report: FeeChallanReport | SQL: 24.6255s | Pandas: 11.2726s | HTML: 8.3812s | TOTAL: 44.2890s | Rows: 53742
+2025-12-10 01:03:17 | INFO | performance | Report: FeeChallanReport | SQL: 19.6435s | Pandas: 0.1103s | HTML: 0.6480s | TOTAL: 20.4111s | Rows: 80631
+2025-12-10 01:04:07 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 80631 | Time: 48.91s | Path: C:\Users\DELL\AppData\Local\Temp\tmp_hxaw2_1.pdf
+2025-12-10 01:04:09 | INFO | performance | Report: FeeChallanReport | SQL: 0.7875s | Pandas: 0.1186s | HTML: 0.4270s | TOTAL: 1.3431s | Rows: 80631
+2025-12-10 01:04:54 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 80631 | Time: 44.49s | Path: C:\Users\DELL\AppData\Local\Temp\tmp6pb_nrpx.pdf
+2025-12-10 01:04:57 | INFO | performance | Report: FeeChallanReport | SQL: 1.4573s | Pandas: 0.2847s | HTML: 0.8450s | TOTAL: 2.5971s | Rows: 80631
+2025-12-10 01:04:57 | INFO | performance | Report: FeeChallanReport | SQL: 1.7006s | Pandas: 0.3161s | HTML: 0.9840s | TOTAL: 3.0118s | Rows: 80631
+2025-12-10 01:06:19 | INFO | performance | Report: FeeChallanReport | SQL: 44.2149s | Pandas: 0.0006s | HTML: 0.0015s | TOTAL: 44.2170s | Rows: 50
+2025-12-10 01:06:32 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 80631 | Time: 94.08s | Path: C:\Users\DELL\AppData\Local\Temp\tmp4vxz8izf.pdf
+2025-12-10 01:06:33 | INFO | performance | PDF Generated (Fast Canvas) | Rows: 80631 | Time: 94.04s | Path: C:\Users\DELL\AppData\Local\Temp\tmp6usllnwu.pdf
+2025-12-10 01:24:44 | INFO | performance | Report: FeeChallanReport | SQL: 4.4446s | Pandas: 0.0004s | HTML: 0.0029s | TOTAL: 4.4481s | Rows: 6
+2025-12-10 01:24:44 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmp5b2712aw.pdf
+2025-12-10 01:24:46 | INFO | performance | Report: FeeChallanReport | SQL: 0.0114s | Pandas: 0.0012s | HTML: 0.0032s | TOTAL: 0.0160s | Rows: 6
+2025-12-10 01:24:46 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.13s | Path: C:\Users\DELL\AppData\Local\Temp\tmpyedufrle.pdf
+2025-12-10 01:24:46 | INFO | performance | Report: FeeChallanReport | SQL: 0.0104s | Pandas: 0.0016s | HTML: 0.0040s | TOTAL: 0.0161s | Rows: 6
+2025-12-10 01:24:46 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.10s | Path: C:\Users\DELL\AppData\Local\Temp\tmpb_l1ri4m.pdf
+2025-12-10 01:25:53 | INFO | performance | Report: FeeChallanReport | SQL: 5.1030s | Pandas: 0.0019s | HTML: 0.0111s | TOTAL: 5.1161s | Rows: 6
+2025-12-10 01:25:54 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.17s | Path: C:\Users\DELL\AppData\Local\Temp\tmpt4j1kleu.pdf
+2025-12-10 01:25:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0106s | Pandas: 0.0006s | HTML: 0.0043s | TOTAL: 0.0156s | Rows: 6
+2025-12-10 01:25:55 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.13s | Path: C:\Users\DELL\AppData\Local\Temp\tmpokdshich.pdf
+2025-12-10 01:25:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0051s | Pandas: 0.0011s | HTML: 0.0025s | TOTAL: 0.0088s | Rows: 6
+2025-12-10 01:25:55 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.11s | Path: C:\Users\DELL\AppData\Local\Temp\tmp9bqzmg1n.pdf
+2025-12-10 01:27:17 | INFO | performance | Report: FeeChallanReport | SQL: 4.6685s | Pandas: 0.0011s | HTML: 0.0060s | TOTAL: 4.6757s | Rows: 6
+2025-12-10 01:27:17 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmpyzrgsnqz.pdf
+2025-12-10 01:27:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0096s | Pandas: 0.0011s | HTML: 0.0032s | TOTAL: 0.0140s | Rows: 6
+2025-12-10 01:27:18 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.11s | Path: C:\Users\DELL\AppData\Local\Temp\tmp768k4_jw.pdf
+2025-12-10 01:27:18 | INFO | performance | Report: FeeChallanReport | SQL: 0.0079s | Pandas: 0.0018s | HTML: 0.0041s | TOTAL: 0.0139s | Rows: 6
+2025-12-10 01:27:18 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.09s | Path: C:\Users\DELL\AppData\Local\Temp\tmphdjrc7te.pdf
+2025-12-10 01:28:33 | INFO | performance | Report: FeeChallanReport | SQL: 0.0071s | Pandas: 0.0011s | HTML: 0.0027s | TOTAL: 0.0110s | Rows: 6
+2025-12-10 01:28:34 | INFO | performance | Excel generated (in memory) | Rows: 6 | Cols: 14
+2025-12-10 01:29:00 | INFO | performance | Report: FeeChallanReport | SQL: 0.0075s | Pandas: 0.0011s | HTML: 0.0029s | TOTAL: 0.0115s | Rows: 6
+2025-12-10 01:29:00 | INFO | performance | CSV generated (in memory) | Rows: 6 | Columns: 14
+2025-12-10 01:38:23 | INFO | performance | Report: FeeChallanReport | SQL: 4.6923s | Pandas: 0.0017s | HTML: 0.0066s | TOTAL: 4.7007s | Rows: 6
+2025-12-10 01:38:23 | INFO | performance | CSV Generated (Disk) | Rows: 6 | Time: 0.02s | Path: C:\Users\DELL\AppData\Local\Temp\tmp2zc44mi9.csv
+2025-12-10 01:41:22 | INFO | performance | Report: FeeChallanReport | SQL: 4.6472s | Pandas: 0.0025s | HTML: 0.0067s | TOTAL: 4.6565s | Rows: 6
+2025-12-10 01:41:23 | INFO | performance | Excel Generated (Disk) | Rows: 6 | Time: 0.60s | Path: C:\Users\DELL\AppData\Local\Temp\tmpejfeqboi.xlsx
+2025-12-10 01:42:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0029s | Pandas: 0.0005s | HTML: 0.0013s | TOTAL: 0.0047s | Rows: 6
+2025-12-10 01:42:27 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmpd9bs7wd5.pdf
+2025-12-10 01:42:29 | INFO | performance | Report: FeeChallanReport | SQL: 0.0037s | Pandas: 0.0007s | HTML: 0.0011s | TOTAL: 0.0055s | Rows: 6
+2025-12-10 01:42:29 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.03s | Path: C:\Users\DELL\AppData\Local\Temp\tmprnu4ywx2.pdf
+2025-12-10 01:42:29 | INFO | performance | Report: FeeChallanReport | SQL: 0.0047s | Pandas: 0.0008s | HTML: 0.0016s | TOTAL: 0.0072s | Rows: 6
+2025-12-10 01:42:29 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.04s | Path: C:\Users\DELL\AppData\Local\Temp\tmp7lk3h9m2.pdf
+2025-12-10 01:49:22 | INFO | performance | Report: FeeChallanReport | SQL: 4.3962s | Pandas: 0.0016s | HTML: 0.0074s | TOTAL: 4.4053s | Rows: 6
+2025-12-10 01:49:22 | INFO | performance | Excel Generated (Disk) | Rows: 6 | Time: 0.46s | Path: C:\Users\DELL\AppData\Local\Temp\tmp4ncps93x.xlsx
+2025-12-10 01:49:30 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0019s | HTML: 0.0028s | TOTAL: 0.0140s | Rows: 6
+2025-12-10 01:49:30 | INFO | performance | CSV Generated (Disk) | Rows: 6 | Time: 0.02s | Path: C:\Users\DELL\AppData\Local\Temp\tmpaxdxh_ma.csv
+2025-12-10 01:49:35 | INFO | performance | Report: FeeChallanReport | SQL: 0.0072s | Pandas: 0.0015s | HTML: 0.0032s | TOTAL: 0.0120s | Rows: 6
+2025-12-10 01:49:35 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmprzh4o2y4.pdf
+2025-12-10 01:49:36 | INFO | performance | Report: FeeChallanReport | SQL: 0.0089s | Pandas: 0.0028s | HTML: 0.0029s | TOTAL: 0.0147s | Rows: 6
+2025-12-10 01:49:37 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.13s | Path: C:\Users\DELL\AppData\Local\Temp\tmpbscs1t3_.pdf
+2025-12-10 01:49:37 | INFO | performance | Report: FeeChallanReport | SQL: 0.0056s | Pandas: 0.0014s | HTML: 0.0034s | TOTAL: 0.0105s | Rows: 6
+2025-12-10 01:49:37 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.10s | Path: C:\Users\DELL\AppData\Local\Temp\tmpile3_nc3.pdf
+2025-12-10 02:06:52 | INFO | performance | Report: FeeChallanReport | SQL: 4.2383s | Pandas: 0.0005s | HTML: 0.0028s | TOTAL: 4.2417s | Rows: 6
+2025-12-10 02:06:52 | INFO | performance | Excel Generated (Disk) | Rows: 6 | Time: 0.20s | Path: C:\Users\DELL\AppData\Local\Temp\tmp9esoios6.xlsx
+2025-12-10 02:06:56 | INFO | performance | Report: FeeChallanReport | SQL: 0.0029s | Pandas: 0.0005s | HTML: 0.0010s | TOTAL: 0.0043s | Rows: 6
+2025-12-10 02:06:56 | INFO | performance | CSV Generated (Disk) | Rows: 6 | Time: 0.01s | Path: C:\Users\DELL\AppData\Local\Temp\tmpr__ak32w.csv
+2025-12-10 02:06:58 | INFO | performance | Report: FeeChallanReport | SQL: 0.0061s | Pandas: 0.0012s | HTML: 0.0023s | TOTAL: 0.0098s | Rows: 6
+2025-12-10 02:06:58 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmp30v8z0vq.pdf
+2025-12-10 02:07:00 | INFO | performance | Report: FeeChallanReport | SQL: 0.0037s | Pandas: 0.0007s | HTML: 0.0016s | TOTAL: 0.0060s | Rows: 6
+2025-12-10 02:07:00 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmprd8ceu19.pdf
+2025-12-10 02:07:00 | INFO | performance | Report: FeeChallanReport | SQL: 0.0036s | Pandas: 0.0010s | HTML: 0.0034s | TOTAL: 0.0082s | Rows: 6
+2025-12-10 02:07:00 | INFO | performance | PDF Generated  | Rows: 6 | Time: 0.04s | Path: C:\Users\DELL\AppData\Local\Temp\tmp0wq4qzmk.pdf
+2025-12-10 02:11:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0079s | Pandas: 0.0015s | HTML: 0.0031s | TOTAL: 0.0126s | Rows: 6
+2025-12-10 02:11:06 | INFO | performance | CSV Generated (Disk) | Rows: 6 | Time: 0.01s | Path: C:\Users\DELL\AppData\Local\Temp\tmp61e8c37t.csv
+2025-12-10 02:15:57 | INFO | performance | Report: FeeChallanReport | SQL: 3.9118s | Pandas: 0.0016s | HTML: 0.0070s | TOTAL: 3.9205s | Rows: 4
+2025-12-10 02:15:57 | INFO | performance | CSV Generated (Disk) | Rows: 4 | Time: 0.02s | Path: C:\Users\DELL\AppData\Local\Temp\tmp182taij0.csv
+2025-12-10 02:16:02 | INFO | performance | Report: FeeChallanReport | SQL: 0.0085s | Pandas: 0.0020s | HTML: 0.0027s | TOTAL: 0.0133s | Rows: 4
+2025-12-10 02:16:02 | INFO | performance | Excel Generated (Disk) | Rows: 4 | Time: 0.41s | Path: C:\Users\DELL\AppData\Local\Temp\tmpnssx_jll.xlsx
+2025-12-10 02:16:06 | INFO | performance | Report: FeeChallanReport | SQL: 0.0077s | Pandas: 0.0016s | HTML: 0.0028s | TOTAL: 0.0122s | Rows: 4
+2025-12-10 02:16:06 | INFO | performance | PDF Generated  | Rows: 4 | Time: 0.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmpwew5mk41.pdf
+2025-12-10 02:16:07 | INFO | performance | Report: FeeChallanReport | SQL: 0.0113s | Pandas: 0.0027s | HTML: 0.0039s | TOTAL: 0.0181s | Rows: 4
+2025-12-10 02:16:07 | INFO | performance | PDF Generated  | Rows: 4 | Time: 0.13s | Path: C:\Users\DELL\AppData\Local\Temp\tmp5qgiacvg.pdf
+2025-12-10 02:16:07 | INFO | performance | Report: FeeChallanReport | SQL: 0.0091s | Pandas: 0.0018s | HTML: 0.0045s | TOTAL: 0.0155s | Rows: 4
+2025-12-10 02:16:07 | INFO | performance | PDF Generated  | Rows: 4 | Time: 0.10s | Path: C:\Users\DELL\AppData\Local\Temp\tmpdpw9tg4f.pdf
+2025-12-10 02:17:16 | INFO | performance | Report: FeeChallanReport | SQL: 13.6384s | Pandas: 0.0025s | HTML: 0.0104s | TOTAL: 13.6514s | Rows: 390
+2025-12-10 02:17:16 | INFO | performance | CSV Generated (Disk) | Rows: 390 | Time: 0.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmpr0nkw2u9.csv
+2025-12-10 02:17:22 | INFO | performance | Report: FeeChallanReport | SQL: 0.0162s | Pandas: 0.0025s | HTML: 0.0111s | TOTAL: 0.0299s | Rows: 390
+2025-12-10 02:17:22 | INFO | performance | Excel Generated (Disk) | Rows: 390 | Time: 0.40s | Path: C:\Users\DELL\AppData\Local\Temp\tmpiay5gh0d.xlsx
+2025-12-10 02:17:23 | INFO | performance | Report: FeeChallanReport | SQL: 0.0239s | Pandas: 0.0030s | HTML: 0.0143s | TOTAL: 0.0413s | Rows: 390
+2025-12-10 02:17:25 | INFO | performance | PDF Generated  | Rows: 390 | Time: 1.28s | Path: C:\Users\DELL\AppData\Local\Temp\tmpou0gi48j.pdf
+2025-12-10 02:17:26 | INFO | performance | Report: FeeChallanReport | SQL: 0.0285s | Pandas: 0.0048s | HTML: 0.0157s | TOTAL: 0.0493s | Rows: 390
+2025-12-10 02:17:27 | INFO | performance | PDF Generated  | Rows: 390 | Time: 1.17s | Path: C:\Users\DELL\AppData\Local\Temp\tmp71ya8g7e.pdf
+2025-12-10 02:17:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0285s | Pandas: 0.0251s | HTML: 0.0127s | TOTAL: 0.0664s | Rows: 390
+2025-12-10 02:17:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0538s | Pandas: 0.0028s | HTML: 0.0151s | TOTAL: 0.0719s | Rows: 390
+2025-12-10 02:17:27 | INFO | performance | Report: FeeChallanReport | SQL: 0.0704s | Pandas: 0.0169s | HTML: 0.0250s | TOTAL: 0.1125s | Rows: 390
+2025-12-10 02:17:30 | INFO | performance | PDF Generated  | Rows: 390 | Time: 2.72s | Path: C:\Users\DELL\AppData\Local\Temp\tmprb4l9sky.pdf
+2025-12-10 02:17:30 | INFO | performance | PDF Generated  | Rows: 390 | Time: 2.74s | Path: C:\Users\DELL\AppData\Local\Temp\tmpokqq6m8r.pdf
+2025-12-10 02:17:30 | INFO | performance | PDF Generated  | Rows: 390 | Time: 2.73s | Path: C:\Users\DELL\AppData\Local\Temp\tmpi73aez31.pdf
+2025-12-10 02:59:49 | INFO | performance | Report: FeeChallanReport | SQL: 13.2973s | Pandas: 0.0012s | HTML: 0.0079s | TOTAL: 13.3065s | Rows: 390
+2025-12-10 02:59:49 | INFO | performance | CSV Generated (Disk) | Rows: 390 | Time: 0.02s | Path: C:\Users\DELL\AppData\Local\Temp\tmpswhvso6s.csv
+2025-12-10 02:59:52 | INFO | performance | Report: FeeChallanReport | SQL: 0.0068s | Pandas: 0.0011s | HTML: 0.0038s | TOTAL: 0.0118s | Rows: 390
+2025-12-10 02:59:52 | INFO | performance | Excel Generated (Disk) | Rows: 390 | Time: 0.33s | Path: C:\Users\DELL\AppData\Local\Temp\tmpf890ngks.xlsx
+2025-12-10 02:59:53 | INFO | performance | Report: FeeChallanReport | SQL: 0.0058s | Pandas: 0.0007s | HTML: 0.0034s | TOTAL: 0.0099s | Rows: 390
+2025-12-10 02:59:54 | INFO | performance | PDF Generated  | Rows: 390 | Time: 0.37s | Path: C:\Users\DELL\AppData\Local\Temp\tmpqhx33kv7.pdf
+2025-12-10 02:59:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0142s | Pandas: 0.0013s | HTML: 0.0059s | TOTAL: 0.0215s | Rows: 390
+2025-12-10 02:59:55 | INFO | performance | PDF Generated  | Rows: 390 | Time: 0.40s | Path: C:\Users\DELL\AppData\Local\Temp\tmp2hpbkkld.pdf
+2025-12-10 02:59:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0070s | Pandas: 0.0009s | HTML: 0.0031s | TOTAL: 0.0111s | Rows: 390
+2025-12-10 02:59:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0117s | Pandas: 0.0010s | HTML: 0.0042s | TOTAL: 0.0170s | Rows: 390
+2025-12-10 02:59:55 | INFO | performance | Report: FeeChallanReport | SQL: 0.0099s | Pandas: 0.0022s | HTML: 0.0092s | TOTAL: 0.0213s | Rows: 390
+2025-12-10 02:59:56 | INFO | performance | PDF Generated  | Rows: 390 | Time: 1.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmpgycs0hkt.pdf
+2025-12-10 02:59:56 | INFO | performance | PDF Generated  | Rows: 390 | Time: 1.18s | Path: C:\Users\DELL\AppData\Local\Temp\tmpg3exbsvu.pdf
+2025-12-10 02:59:56 | INFO | performance | PDF Generated  | Rows: 390 | Time: 1.14s | Path: C:\Users\DELL\AppData\Local\Temp\tmp9eehfccp.pdf
+2025-12-11 15:13:21 | INFO | performance | Report: FeeChallanReport | SQL: 4.5514s | Pandas: 0.0013s | HTML: 0.0041s | TOTAL: 4.5569s | Rows: 7
+2025-12-11 15:13:21 | INFO | performance | PDF Generated  | Rows: 7 | Time: 0.08s | Path: C:\Users\DELL\AppData\Local\Temp\tmpvdct65p_.pdf
+2025-12-11 15:13:22 | INFO | performance | Report: FeeChallanReport | SQL: 0.0058s | Pandas: 0.0014s | HTML: 0.0018s | TOTAL: 0.0092s | Rows: 7
+2025-12-11 15:13:22 | INFO | performance | PDF Generated  | Rows: 7 | Time: 0.04s | Path: C:\Users\DELL\AppData\Local\Temp\tmpa4tjgqff.pdf
+2025-12-11 15:13:22 | INFO | performance | Report: FeeChallanReport | SQL: 0.0046s | Pandas: 0.0007s | HTML: 0.0010s | TOTAL: 0.0063s | Rows: 7
+2025-12-11 15:13:22 | INFO | performance | PDF Generated  | Rows: 7 | Time: 0.05s | Path: C:\Users\DELL\AppData\Local\Temp\tmph18f4oxm.pdf
+2026-01-11 17:48:04 | INFO | performance | Report: FeeChallanReport | SQL: 9.0996s | Pandas: 0.0038s | HTML: 0.0174s | TOTAL: 9.1210s | Rows: 29
+2026-01-11 17:48:05 | INFO | performance | PDF Generated  | Rows: 29 | Time: 0.43s | Path: C:\Users\DELL\AppData\Local\Temp\tmpnh0xfepj.pdf
+2026-01-11 17:48:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0125s | Pandas: 0.0020s | HTML: 0.0037s | TOTAL: 0.0184s | Rows: 29
+2026-01-11 17:48:05 | INFO | performance | PDF Generated  | Rows: 29 | Time: 0.22s | Path: C:\Users\DELL\AppData\Local\Temp\tmpuvf11brt.pdf
+2026-01-11 17:48:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0094s | Pandas: 0.0026s | HTML: 0.0023s | TOTAL: 0.0144s | Rows: 29
+2026-01-11 17:48:05 | INFO | performance | Report: FeeChallanReport | SQL: 0.0094s | Pandas: 0.0012s | HTML: 0.0037s | TOTAL: 0.0145s | Rows: 29
+2026-01-11 17:48:06 | INFO | performance | PDF Generated  | Rows: 29 | Time: 0.34s | Path: C:\Users\DELL\AppData\Local\Temp\tmppnypljw5.pdf
+2026-01-11 17:48:06 | INFO | performance | PDF Generated  | Rows: 29 | Time: 0.36s | Path: C:\Users\DELL\AppData\Local\Temp\tmp3k5qs5tv.pdf
+2026-01-11 18:01:43 | INFO | performance | Report: ResultLedgerReport | SQL: 2.3888s | Pandas: 0.0294s | HTML: 0.0000s | TOTAL: 2.4202s | Rows: 5440
+2026-01-11 18:10:22 | INFO | performance | Report: ResultLedgerReport | SQL: 0.0073s | Pandas: 0.0372s | HTML: 0.0000s | TOTAL: 0.0473s | Rows: 5440
+2026-01-11 18:10:31 | INFO | performance | Report: ResultLedgerReport | SQL: 0.0041s | Pandas: 0.0198s | HTML: 0.0000s | TOTAL: 0.0252s | Rows: 5440
+2026-01-11 18:13:33 | INFO | performance | Report: ResultLedgerReport | SQL: 0.0043s | Pandas: 0.0325s | HTML: 0.0000s | TOTAL: 0.0392s | Rows: 5440
+2026-01-11 18:17:29 | INFO | performance | Report: ResultLedgerReport | SQL: 0.0028s | Pandas: 0.0225s | HTML: 0.0000s | TOTAL: 0.0269s | Rows: 5440
+2026-01-11 18:17:51 | INFO | performance | Report: ResultLedgerReport | SQL: 1.9402s | Pandas: 0.0102s | HTML: 0.0000s | TOTAL: 1.9513s | Rows: 5440
+2026-01-11 18:17:52 | INFO | performance | Report: ResultLedgerReport | SQL: 0.0017s | Pandas: 0.0137s | HTML: 0.0000s | TOTAL: 0.0164s | Rows: 5440
+2026-01-11 18:19:01 | INFO | performance | Report: ResultLedgerReport | SQL: 0.0019s | Pandas: 0.0231s | HTML: 0.0000s | TOTAL: 0.0260s | Rows: 5440
+2026-01-20 00:59:31 | INFO | performance | Report: FeeChallanReport | SQL: 6.9241s | Pandas: 0.0020s | HTML: 0.0071s | TOTAL: 6.9333s | Rows: 29
+2026-01-20 01:23:15 | INFO | performance | Report: Student Ledger PDF (22021519) | SQL: 4.7652s | Pandas: 3.1768s | HTML: 7.9420s | TOTAL: 15.8840s
+2026-01-20 01:23:31 | INFO | performance | Report: Student Ledger PDF (22021519) | SQL: 4.5705s | Pandas: 3.0470s | HTML: 7.6175s | TOTAL: 15.2351s
+2026-01-20 01:23:49 | INFO | performance | Report: Student Ledger PDF (22021519) | SQL: 5.3435s | Pandas: 3.5623s | HTML: 8.9058s | TOTAL: 17.8116s
+2026-01-20 01:30:25 | INFO | performance | Report: Student Ledger PDF (22021519) | SQL: 2.6244s | Pandas: 1.7496s | HTML: 4.3740s | TOTAL: 8.7480s
+2026-01-20 01:30:34 | INFO | performance | Report: Student Ledger PDF (22021519) | SQL: 2.0644s | Pandas: 1.3763s | HTML: 3.4406s | TOTAL: 6.8813s
+2026-01-20 01:30:50 | INFO | performance | Report: Student Ledger PDF (22021519) | SQL: 4.8206s | Pandas: 3.2137s | HTML: 8.0343s | TOTAL: 16.0686s
+2026-01-20 02:37:31 | INFO | performance | Report: Ledger_22021519 | SQL: 5.4070s | Pandas: 2.7035s | HTML: 5.4070s | TOTAL: 13.5174s
+2026-01-20 02:37:47 | INFO | performance | Report: Ledger_22021519 | SQL: 5.6691s | Pandas: 2.8345s | HTML: 5.6691s | TOTAL: 14.1727s
+2026-01-20 02:37:53 | INFO | performance | Report: Ledger_22021519 | SQL: 2.3174s | Pandas: 1.1587s | HTML: 2.3174s | TOTAL: 5.7936s
+2026-01-20 02:50:12 | INFO | performance | Report: Ledger_22021519 | SQL: 6.1770s | Pandas: 3.0885s | HTML: 6.1770s | TOTAL: 15.4425s
+2026-01-20 02:56:29 | INFO | performance | Report: Ledger_22021519 | SQL: 7.0884s | Pandas: 3.5442s | HTML: 7.0884s | TOTAL: 17.7211s
+2026-01-20 03:14:23 | INFO | performance | Report: Ledger_22021519 | SQL: 3.3232s | Pandas: 1.6616s | HTML: 3.3232s | TOTAL: 8.3081s
+2026-01-20 03:14:41 | INFO | performance | Report: Ledger_22021519 | SQL: 6.6064s | Pandas: 3.3032s | HTML: 6.6064s | TOTAL: 16.5160s
+2026-01-20 03:14:51 | INFO | performance | Report: Ledger_22021519 | SQL: 4.0688s | Pandas: 2.0344s | HTML: 4.0688s | TOTAL: 10.1720s
+2026-01-20 03:39:03 | INFO | performance | Report: Ledger_22021519 | SQL: 1.8509s | Pandas: 0.9254s | HTML: 1.8509s | TOTAL: 4.6271s
+2026-01-20 03:40:23 | INFO | performance | Report: Ledger_22021519 | SQL: 1.7610s | Pandas: 0.8805s | HTML: 1.7610s | TOTAL: 4.4025s
+2026-01-20 03:50:31 | INFO | performance | Report: Ledger_22021519 | SQL: 2.3135s | Pandas: 1.1567s | HTML: 2.3135s | TOTAL: 5.7837s
+2026-01-20 10:06:18 | INFO | performance | Report: Ledger_22021519 | SQL: 6.2819s | Pandas: 3.1409s | HTML: 6.2819s | TOTAL: 15.7047s
+2026-01-20 10:06:38 | INFO | performance | Report: Ledger_22021519 | SQL: 6.7478s | Pandas: 3.3739s | HTML: 6.7478s | TOTAL: 16.8696s
+2026-01-20 10:06:53 | INFO | performance | Report: Ledger_22021519 | SQL: 6.0483s | Pandas: 3.0241s | HTML: 6.0483s | TOTAL: 15.1207s
+2026-01-20 10:21:37 | INFO | performance | Report: Ledger_22021519 | SQL: 6.2675s | Pandas: 3.1338s | HTML: 6.2675s | TOTAL: 15.6689s
+2026-01-20 10:22:22 | INFO | performance | Report: Ledger_22021519 | SQL: 5.8636s | Pandas: 2.9318s | HTML: 5.8636s | TOTAL: 14.6591s
+2026-01-20 10:22:41 | INFO | performance | Report: Ledger_22021519 | SQL: 6.0592s | Pandas: 3.0296s | HTML: 6.0592s | TOTAL: 15.1479s
+2026-01-20 10:22:56 | INFO | performance | Report: Ledger_22021519 | SQL: 6.1849s | Pandas: 3.0925s | HTML: 6.1849s | TOTAL: 15.4623s
+2026-01-20 10:31:45 | INFO | performance | Report: Ledger_23021519 | SQL: 7.8395s | Pandas: 3.9197s | HTML: 7.8395s | TOTAL: 19.5987s
+2026-01-20 10:32:05 | INFO | performance | Report: Ledger_23021519 | SQL: 7.7780s | Pandas: 3.8890s | HTML: 7.7780s | TOTAL: 19.4450s
+2026-01-20 10:32:44 | INFO | performance | Report: Ledger_23021519 | SQL: 15.5028s | Pandas: 7.7514s | HTML: 15.5028s | TOTAL: 38.7569s
+2026-01-20 10:32:48 | INFO | performance | Report: Ledger_23021519 | SQL: 17.1787s | Pandas: 8.5893s | HTML: 17.1787s | TOTAL: 42.9467s
+2026-01-20 10:33:07 | INFO | performance | Report: Ledger_23021519 | SQL: 24.7715s | Pandas: 12.3858s | HTML: 24.7715s | TOTAL: 61.9288s
+2026-01-20 10:33:36 | INFO | performance | Report: Ledger_23021519 | SQL: 9.1091s | Pandas: 4.5546s | HTML: 9.1091s | TOTAL: 22.7729s
+2026-01-20 10:34:28 | INFO | performance | Report: Ledger_23021519 | SQL: 8.7273s | Pandas: 4.3637s | HTML: 8.7273s | TOTAL: 21.8184s
+2026-01-20 12:43:12 | INFO | performance | Report: Ledger_23021519 | SQL: 8.7481s | Pandas: 4.3741s | HTML: 8.7481s | TOTAL: 21.8703s
+2026-01-20 12:43:34 | INFO | performance | Report: Ledger_23021519 | SQL: 7.8248s | Pandas: 3.9124s | HTML: 7.8248s | TOTAL: 19.5621s
+2026-01-20 12:43:57 | INFO | performance | Report: Ledger_23021519 | SQL: 9.0786s | Pandas: 4.5393s | HTML: 9.0786s | TOTAL: 22.6964s
+2026-01-20 12:44:15 | INFO | performance | Report: Ledger_23021519 | SQL: 16.4874s | Pandas: 8.2437s | HTML: 16.4874s | TOTAL: 41.2184s

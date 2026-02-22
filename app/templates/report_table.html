@@ -1,0 +1,9 @@
+<!-- app\templates\report_table.html-->
+{% for row in data %}
+<tr>
+    {% for col in row %}
+        <td>{{ col }}</td>
+    {% endfor %}
+</tr>
+{% endfor %}
+

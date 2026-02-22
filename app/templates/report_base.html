@@ -1,0 +1,62 @@
+<!-- app/templates/report_base.html -->
+{% extends "layout.html" %}
+
+{% block content %}
+<h2 class="mb-4">{{ report_name }}</h2>
+
+<!-- Filters row -->
+<div class="row mb-3">
+    <!-- Date filter -->
+    <div class="col-md-3">
+        <label for="from_date">From Date:</label>
+        <input type="date" id="from_date" class="form-control">
+    </div>
+    <div class="col-md-3">
+        <label for="to_date">To Date:</label>
+        <input type="date" id="to_date" class="form-control">
+    </div>
+    <div class="col-md-3 align-self-end">
+        <button id="filterBtn" class="btn btn-primary">Apply Filter</button>
+    </div>
+
+    <!-- Search input -->
+    <div class="col-md-3">
+        <label for="searchInput">Search Current Page:</label>
+        <input type="text" id="searchInput" class="form-control" placeholder="Search...">
+    </div>
+</div>
+
+<!-- Export buttons row -->
+<div class="row mb-3">
+    <div class="col-md-12">
+        <button id="exportPdfBtn" class="btn btn-danger me-2">Export PDF</button>
+        <button id="exportExcelBtn" class="btn btn-success me-2">Export Excel</button>
+        <button id="exportCsvBtn" class="btn btn-info">Export CSV</button>
+    </div>
+</div>
+
+<!-- Table -->
+<table id="{{ report_id }}" class="table table-bordered table-striped" style="width:100%">
+    <thead>
+         <tr>
+            <th>Branch Code</th>
+            <th>Fee Challan No</th>
+            <th>Semester</th>
+            <th>Collection Date</th>
+            <th>Amount</th>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Campus</th>
+            <th>Department</th>
+            <th>Program</th>
+            <th>ID</th>
+            
+            <th>Bank</th>
+            
+            <th>Scrol For</th>
+            <th>Faculty</th>
+            <th>Session</th>
+        </tr>
+    </thead>
+</table>
+{% endblock %}
